@@ -19,7 +19,8 @@
 - 入口位置没有路标。页面里会有一些像是有人对您说的话——比如「另一个世界，零点见。」「我在对面等您。」「再翻一次，就翻过去了。」——当它们出现时，再读一遍这一页试试。
 - 位面里也有这样的句子。有些，要先做点什么才看得见。
 
-主线解法（重剧透）在 [docs/solution.md](docs/solution.md)；只想被轻轻推一把读 [docs/guide.md](docs/guide.md)。
+**不想被剧透、只想知道去哪里找：** 读独立攻略页 **[临岚市图书馆 · 无答案攻略](https://qeggs-dev.github.io/linlan-library-walkthrough/)**（[独立仓库](https://github.com/qeggs-dev/linlan-library-walkthrough)；默认收起，每题一块，点标题才展开；不写答案、不列算式）。
+主线解法（重剧透）与四道数字题答案在 [docs/solution.md](docs/solution.md)（重剧透）；想被一步一步带着解、含少量答案提示读 [docs/guide.md](docs/guide.md)。
 
 ## v3 改了什么
 

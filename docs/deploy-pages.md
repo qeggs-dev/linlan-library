@@ -37,3 +37,10 @@
 
 - 自定义域名目前不需要。
 - Open Graph 预览图是可选增强项，当前未配置。
+
+
+## 独立攻略站
+
+- 无答案 HTML 攻略与游戏本体分开托管：<https://qeggs-dev.github.io/linlan-library-walkthrough/>
+- 攻略源码仓：<https://github.com/qeggs-dev/linlan-library-walkthrough>（public；独立 main 根目录 GitHub Pages、HTTPS）。
+- 攻略默认全部收起，点击标题或目录才展开单个小解密板块；本仓库不存攻略正文。
