@@ -44,3 +44,15 @@
 - 无答案 HTML 攻略与游戏本体分开托管：<https://qeggs-dev.github.io/linlan-library-walkthrough/>
 - 攻略源码仓：<https://github.com/qeggs-dev/linlan-library-walkthrough>（public；独立 main 根目录 GitHub Pages、HTTPS）。
 - 攻略默认全部收起，点击标题或目录才展开单个小解密板块；本仓库不存攻略正文。
+
+
+## Cloudflare Pages 同步镜像（2026-12-17）
+
+两站同时直传到 Cloudflare Pages（production branch `main`，HTTPS）：
+
+- 游戏：<https://linlan-library.pages.dev/>（项目 `linlan-library`）
+- 无答案攻略：<https://linlan-library-walkthrough.pages.dev/>（项目 `linlan-library-walkthrough`）
+
+部署方式：`wrangler pages deploy <静态目录> --project-name <项目> --branch main`；当前为直接上传（direct upload），不是 Git 自动构建——以后更新需重新执行部署。Cloudflare Pages 默认启用美化 URL：访问 `/home.html`、`/planes/flesh.html` 等会重定向到无扩展名路径（如 `/home`、`/planes/flesh`）；站内相对链接仍正常。
+
+Cloudflare 线上核验：真 Edge 从 `https://linlan-library.pages.dev/` 加载了 iframe 外壳与五入口，点「夜巡路线」→「闭馆之后的钟」并刷新后进入 0 位读者（frame URL 为 `/planes/zero`）；攻略页 `https://linlan-library-walkthrough.pages.dev/` 默认全部收起、点标题或目录才展开、移动端无横向溢出、控制台无错。
