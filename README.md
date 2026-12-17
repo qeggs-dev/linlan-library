@@ -91,7 +91,7 @@ node --test --test-isolation=none "tests/*.test.mjs"
 | [docs/design.md](docs/design.md) | 设计说明；末尾「三期」一节为当前口径 |
 | [docs/verification.md](docs/verification.md) | 验收记录；末尾「三期」一节为最新 |
 | [docs/art.md](docs/art.md) | 主视觉记录（自然语言 prompt 与用量） |
-| [docs/deploy-pages.md](docs/deploy-pages.md) | 验收后上 GitHub Pages 的步骤（**还没建仓库**） |
+| [docs/deploy-pages.md](docs/deploy-pages.md) | GitHub Pages 部署记录（已上线）与仓库信息 |
 | [docs/copy-notes.md](docs/copy-notes.md) · [docs/puzzle-notes.md](docs/puzzle-notes.md) · [docs/build-contract.md](docs/build-contract.md) | 一期设计史（部分口径已被 v3 覆盖） |
 
 ## 许可
