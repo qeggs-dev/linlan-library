@@ -1,30 +1,39 @@
-# 验收后上 GitHub Pages（现在还没建仓库）
+# GitHub Pages 部署记录
 
-按用户要求：**先交付本地内容，验收后再考虑建立仓库**。本文件只是就绪清单。
+**状态：已上线。**
 
-## 现状
+- 在线地址：<https://qeggs-dev.github.io/linlan-library/>
+- 仓库：<https://github.com/qeggs-dev/linlan-library>（public，默认分支 `main`）
+- 部署来源：GitHub Pages 的 `Deploy from a branch` → `main` → `/`（根目录），HTTPS enforced；根目录有 `.nojekyll`，使用 GitHub 自带 Pages build（legacy），无需 GitHub Actions。
+- 站点是纯静态、无构建、无运行时依赖；所有资源为相对路径，可部署在 `/<repo>/` 子路径。入口 `index.html` 是 iframe 外壳，`home.html` 与 `planes/` 必须一起部署。
 
-- 纯静态、无构建、无依赖；所有资源相对路径，可以放在仓库根或任意子路径。入口 <code>index.html</code> 是 iframe 外壳；必须把 <code>home.html</code> 与 <code>planes/</code> 一起部署。
-- 根目录有 <code>.nojekyll</code>，绕过 Jekyll 对下划线文件的忽略。
-- 没有绝对路径、没有本机用户名、没有内网地址、没有凭据。
+## 仓库信息
 
-## 验收后 5 步
+- 描述：临岚市图书馆 · 夜间官网｜刷新才翻页的文艺悬疑伪官网：五篇独立小故事、四道数字谜题。
+- 主页：<https://qeggs-dev.github.io/linlan-library/>
+- 主题：`interactive-fiction`、`arg`、`web-game`、`puzzle-game`、`static-site`、`github-pages`、`chinese-web-novel`、`horror`、`iframe`、`web-experiment`
+- 许可：[MIT](../LICENSE)，Copyright (c) 2026 Qeggs。
+- 本地入口与可复现验证命令见 [README](../README.md)。
 
-1. 在 GitHub 新建仓库（例如 <code>linlan-library</code>）。
-2. 把 <code>linlan-library/</code> 内的**全部内容**放到仓库根（index.html、assets/、docs/、tests/、tools/、README.md、LICENSE、.nojekyll、.gitignore、package.json）。
-3. 仓库 Settings → Pages → Build and deployment → Source 选 **Deploy from a branch** → 分支 main → 目录 <code>/ (root)</code> → Save。
-4. 等 Pages 给地址（通常 <code>https://&lt;账号&gt;.github.io/&lt;仓库&gt;/</code>）后，打开验证：首页、五版刷新、声音、取书码 2741、结局 dialog、移动端。
-5. 可给 README 顶部加 Pages 链接。别把 <code>?v=</code> 写进公开入口。
+## 发布前核对
 
-## 不要带上去的东西
+- 公开文件无绝对本机路径、本机用户名、内网地址、凭据或令牌。
+- 没有把虚拟环境、`__pycache__`、本地构建 zip 或预览服务依赖提交进仓库。
+- 站点从仓库根部署；README、LICENSE、`.nojekyll`、`package.json` 的 homepage/repository/keywords 已在首个发布提交中一并完善。
 
-- <code>assets/img/raw/</code> 的两张 2.3MB PNG 可保留作来源；若想轻量，可删或忽略并把 <code>tools/optimize_art.py</code> 的产物保留即可。
-- 截图验收目录 <code>screenshots/</code> 可按需保留或进 .gitignore。
-- 本机虚拟环境 <code>.venv</code> 不属于此项目，不会在 <code>linlan-library/</code> 内。
-- 别把本地预览端口或本机凭据写进 README。
+## 上线核验（2026-12-17）
 
-## 可选（验收通过后再定）
+- `https://qeggs-dev.github.io/linlan-library/` 返回 200；`home.html`、五个位面、`assets/js/app.js`、`.nojekyll` 均 200。
+- 真 Edge 从线上 URL 加载：iframe 外壳、主页第 1 版、五入口 RIFTS 正常；点夜巡路线「本馆数据」再刷新进入夹层（`stair.html`），`stairGate` 初始隐藏；无 console error / 失败请求。
+- Pages 最新构建状态 `built`，其 commit 与 `main` HEAD 一致。
 
-- 把「虚构声明」在首屏 / footer 文案里保留（已存在于 footer）。
-- 自定义域名（不需要）。
-- 加 Open Graph 预览图（可选：hero JPEG）。
+## 以后更新
+
+1. 在仓库根目录修改并执行 `node --test --test-isolation=none "tests/*.test.mjs"` 与所需的浏览器验收。
+2. `git add -A && git commit -m "..." && git push origin main`。
+3. GitHub Pages 会在 push 后自动重建；从线上地址复核一次即可。
+
+## 其他
+
+- 自定义域名目前不需要。
+- Open Graph 预览图是可选增强项，当前未配置。
