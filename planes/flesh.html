@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#100202">
+<title>食书层 · 未编目区</title>
+<style>
+  :root { --bg:#080202; --wine:#1a0504; --bone:#e7d8c4; --dim:#ad8f7f; --faint:#9a7d6e; --blood:#8e1712; --hot:#d95036; --line:rgba(231,216,196,.18); }
+  * { box-sizing:border-box; }
+  html { background:#080202; scroll-behavior:smooth; }
+  body { margin:0; min-width:320px; overflow-x:hidden; background:radial-gradient(1000px 700px at 50% 0%, #300b08 0%, #100303 48%, #060101 100%); color:var(--bone); font-family:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif; line-height:1.9; -webkit-font-smoothing:antialiased; }
+  body::before { content:""; position:fixed; inset:0; z-index:30; pointer-events:none; opacity:.32; background:repeating-linear-gradient(173deg,transparent 0 9px,rgba(163,31,17,.14) 9px 10px,transparent 10px 26px); mix-blend-mode:screen; }
+  body::after { content:""; position:fixed; inset:0; z-index:31; pointer-events:none; box-shadow:inset 0 0 160px 50px rgba(0,0,0,.85); }
+  a { color:inherit; text-underline-offset:.25em; }
+  a:hover { color:var(--hot); }
+  ::selection { background:var(--blood); color:#ffe4d0; }
+  .top { position:relative; z-index:2; display:flex; justify-content:space-between; gap:20px; padding:22px clamp(20px,4vw,54px); border-bottom:1px solid var(--line); color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.14em; line-height:1.8; }
+  .top b { color:var(--bone); font-weight:400; }
+  main { position:relative; z-index:2; }
+  .hero { min-height:94vh; display:flex; flex-direction:column; justify-content:flex-end; padding:clamp(60px,12vh,130px) clamp(20px,6vw,90px) clamp(42px,7vh,88px); position:relative; isolation:isolate; overflow:hidden; }
+  .hero::before { content:""; position:absolute; inset:0; z-index:-2; background:var(--wine) url("img/flesh.jpg") center 38%/cover no-repeat; filter:saturate(.78) contrast(1.06) brightness(.66); transform:scale(1.02); }
+  .hero::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(4,1,1,.48) 0%,rgba(10,2,2,.3) 28%,rgba(8,1,1,.73) 60%,#080202 100%), radial-gradient(60% 70% at 50% 34%,transparent 0 28%,rgba(7,1,1,.6) 75%,rgba(4,0,0,.95) 100%); }
+  .hero-kicker { margin:0 0 6px; color:var(--hot); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.32em; }
+  h1 { margin:0; font-weight:700; color:#f2dfca; font-size:clamp(86px,19vw,270px); line-height:.98; letter-spacing:.02em; text-shadow:0 0 38px rgba(215,58,35,.46), 0 3px 0 #3d0805, 0 0 110px rgba(175,24,16,.55); }
+  h1 span { display:inline-block; transform:rotate(-1.5deg); }
+  h1 span:nth-child(2) { transform:translateY(.035em) rotate(1.8deg); }
+  h1 span:nth-child(3) { transform:rotate(-.8deg); }
+  .hero-sub { margin:26px 0 0; max-width:810px; color:#ead6c7; font-size:clamp(20px,2.5vw,34px); line-height:1.65; letter-spacing:.05em; }
+  .hero-note { margin:30px 0 0; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.08em; }
+  .hero-note span { color:var(--hot); }
+  .section { width:min(100% - 40px,940px); margin-inline:auto; padding:clamp(68px,11vh,120px) 0; border-bottom:1px solid var(--line); }
+  .kicker { margin:0 0 10px; color:var(--hot); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.24em; }
+  h2 { margin:0 0 24px; color:var(--bone); font-weight:700; font-size:clamp(32px,4.7vw,58px); line-height:1.35; letter-spacing:.03em; text-wrap:balance; }
+  .prose p { margin:0 0 17px; color:#c4a99a; font-size:clamp(16px,1.55vw,20px); line-height:2.08; letter-spacing:.025em; }
+  .prose strong { color:var(--bone); font-weight:400; }
+  .prose .red { color:#dc725b; }
+  .prose .drop-cap::first-letter { float:left; margin:.12em .12em 0 0; color:var(--hot); font-size:3.45em; line-height:.85; font-weight:700; text-shadow:0 0 22px rgba(208,45,27,.35); }
+  .notice { margin:32px 0 6px; padding:22px 26px; border-left:3px solid var(--blood); background:rgba(83,10,8,.3); color:#d5b4a3; font-size:clamp(17px,1.8vw,22px); line-height:2; letter-spacing:.06em; transform:rotate(-.5deg); }
+  .notice small { display:block; margin-top:8px; color:var(--faint); font-size:11px; font-family:"PingFang SC","Microsoft YaHei",sans-serif; letter-spacing:.08em; }
+  .book { padding-bottom:84px; border-bottom:0; }
+  .book .lede { margin:0 0 26px; color:var(--dim); font-size:15px; line-height:1.9; }
+  .page { position:relative; min-height:380px; padding:clamp(25px,4vw,48px) clamp(21px,4.6vw,58px) clamp(34px,4vw,46px); background:radial-gradient(ellipse at 85% 20%,rgba(128,23,17,.34) 0,transparent 32%), radial-gradient(ellipse at 20% 92%,rgba(117,31,22,.22) 0,transparent 28%), #dbcab1; color:#30110f; box-shadow:0 30px 64px -22px rgba(0,0,0,.8), inset 0 0 80px rgba(78,22,13,.28); transform:rotate(-.55deg); overflow:hidden; }
+  .page::before { content:""; position:absolute; right:4%; top:0; width:12px; height:38%; background:linear-gradient(180deg,#7b1412,transparent); opacity:.5; border-radius:0 0 80% 80%; filter:blur(1px); }
+  .page::after { content:""; position:absolute; right:7%; top:0; width:4px; height:65%; background:linear-gradient(180deg,#8f1a15,transparent); opacity:.55; border-radius:0 0 50% 50%; }
+  .page-no { margin:0 0 22px; color:#7a2e24; font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.2em; }
+  blockquote { margin:0; padding:0; color:#2a0c0a; font-size:clamp(22px,2.6vw,35px); line-height:1.8; letter-spacing:.035em; font-weight:600; }
+  blockquote small { display:block; margin-top:14px; color:#78433a; font-size:13px; font-weight:400; letter-spacing:.05em; }
+  .page.wet-in blockquote { animation:wetIn .42s ease-out both; }
+  @keyframes wetIn { from { opacity:0; filter:blur(3px); transform:translateY(6px); } to { opacity:1; filter:blur(0); transform:none; } }
+  .book-actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; align-items:center; }
+  button, .backlink { display:inline-block; border:1px solid #a54431; background:rgba(69,10,8,.44); color:#f0dac3; padding:13px 22px; font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:13px; letter-spacing:.12em; line-height:1.6; cursor:pointer; text-decoration:none; transition:background .2s,color .2s,border-color .2s; }
+  button:hover, button:focus-visible, .backlink:hover { background:#bd4b34; border-color:#f2ab91; color:#160403; outline:none; }
+  .backlink[hidden], button[hidden] { display:none !important; }
+  .afterword { margin:34px 0 0; color:var(--faint); font-size:14px; line-height:1.95; }
+  .other-world { margin:30px 0 0; padding-top:22px; border-top:1px solid var(--line); color:#f1dcc3; font-size:clamp(22px,2.6vw,34px); line-height:1.9; letter-spacing:.055em; }
+  .other-world span { display:block; margin-top:8px; color:#dc725b; font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.12em; }
+  .endnote { width:min(100% - 40px,940px); margin:0 auto; padding:70px 0 100px; text-align:center; color:#b39584; font-size:clamp(20px,2.4vw,31px); line-height:2; letter-spacing:.04em; }
+  .endnote p { margin:0; }
+  .endnote .dim { color:var(--faint); font-size:14px; margin-top:20px; }
+  .endnote .backlink { margin-top:34px; }
+  .foot { position:relative; z-index:2; width:min(100% - 40px,940px); margin:0 auto; padding:24px 0 68px; border-top:1px solid var(--line); color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; line-height:1.9; letter-spacing:.08em; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  .shake { animation:shake .3s linear; }
+  @keyframes shake { 0%,100%{transform:translate(0,0);} 20%{transform:translate(-2px,1px);} 40%{transform:translate(2px,-1px);} 60%{transform:translate(-1px,2px);} 80%{transform:translate(1px,-2px);} }
+  [hidden] { display:none !important; }
+  p.flesh-invite { margin:28px 0 0; padding-top:20px; border-top:1px solid var(--line); color:#ead5c3; font-size:clamp(20px,2.2vw,29px); line-height:1.85; letter-spacing:.05em; }
+  p.flesh-invite span { display:block; margin-top:8px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.12em; line-height:1.9; }
+  .flesh-gate { padding-bottom:94px; }
+  .flesh-gate .flesh-gate-mark { margin:0; color:var(--dim); font-size:15px; line-height:1.9; letter-spacing:.08em; }
+  .flesh-gate-form { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+  .flesh-gate-form input { flex:1 1 220px; min-width:0; border:0; border-bottom:1px solid var(--dim); background:transparent; color:var(--bone); padding:12px 4px; font:inherit; font-size:18px; letter-spacing:.06em; outline:none; border-radius:0; }
+  .flesh-gate-form input::placeholder { color:var(--faint); }
+  .flesh-gate-form input:focus { border-color:var(--hot); }
+  .flesh-gate .flesh-gate-out { min-height:2.2em; margin:20px 0 0; color:#e6d0bd; font-size:clamp(20px,2vw,26px); line-height:1.85; letter-spacing:.035em; }
+  .flesh-gate .flesh-gate-out.is-right { color:#f4e2cd; }
+  @media (max-width:660px) {
+    .top { flex-direction:column; gap:2px; padding:17px 20px; }
+    .hero { min-height:88vh; padding:56px 20px 46px; }
+    .hero-sub { margin-top:20px; }
+    .page { min-height:350px; }
+    .notice { padding:18px 19px; }
+    .foot { flex-direction:column; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none !important; transition:none !important; } }
+</style>
+</head>
+<body data-plane="flesh">
+<header class="top"><span><b>临岚市图书馆</b>　/　本馆无法管理之地</span><span>未编目区　·　食书层</span></header>
+<main>
+  <section class="hero">
+    <p class="hero-kicker">THE EATING STACKS / 原闭架书库 · B2</p>
+    <h1 aria-label="食书层"><span>食</span><span>书</span><span>层</span></h1>
+    <p class="hero-sub">这一层不借书。<br>这一层吃书。</p>
+    <p class="hero-note">灯还亮着。<span>书架在嚼。</span></p>
+  </section>
+
+  <section class="section prose" aria-labelledby="originTitle">
+    <p class="kicker">ONE / 由来</p>
+    <h2 id="originTitle">它们曾经只是书架。</h2>
+    <p class="drop-cap">这里原本也是闭架书库。三年前，书架开始长牙。</p>
+    <p>起先只是咬坏书脊。后来，它们学会了嚼。目录被血泡软的那天，馆里把这一层从平面图上刮掉了。</p>
+    <p>值班员不再下来。值班员不再上班。</p>
+    <p>但它们还在读。它们读得很慢，一页一页，从封面嚼到版权页。<strong>遇到读者，就连同手里的书一起读。</strong></p>
+    <div class="notice">「请保持安静。请勿投喂。」<small>——原 B2 层入口告示。后半张已经被吃掉。</small></div>
+    <p id="biteInvite" class="flesh-invite" data-inplane-world="flesh-bite" hidden>书脊上的齿痕都朝这一边。<span>把这一页再翻一次，去咬痕廊看看。</span></p>
+  </section>
+
+  <section class="section prose" aria-labelledby="whyTitle">
+    <p class="kicker">TWO / 它们要什么</p>
+    <h2 id="whyTitle">不是要您。<br>是饿了。</h2>
+    <p>它们不恨您。起初，它们不知道您是谁，也不知道「您」是什么。<br>您只是恰好站在纸的旁边。</p>
+    <p id="panInvite" class="flesh-invite" data-inplane-world="flesh-pan" hidden>盆底留着几枚嚼过又吐出来的半片。<span>把这一页再翻一次，去反刍盆看看。</span></p>
+    <p>这里没有门卫，没有规章，没有值班员。本馆管不到这一层——<span class="red">这一层已经不在本馆的平面图上了。</span></p>
+    <p>本馆建议您：<strong>不要出声。不要流血。不要翻页。</strong><br>本馆的建议到门口为止。</p>
+    <p id="tubeInvite" class="flesh-invite" data-inplane-world="flesh-tube" hidden>墙里有一条管子，还在替它传话。<span>把这一页再翻一次，去听胃管看看。</span></p>
+  </section>
+
+  <section class="section book" aria-labelledby="bookTitle">
+    <p class="kicker">THREE / 一本还没读完的书</p>
+    <h2 id="bookTitle">它在读您。</h2>
+    <p class="lede">书页是湿的。字迹还认得出来。请翻开——不，别翻开。</p>
+    <p id="sewInvite" class="flesh-invite" data-inplane-world="flesh-sew" hidden>有些字散了，又被粗线缝回去。<span>把这一页再翻一次，去缝字台看看。</span></p>
+    <div class="page" id="bookPage">
+      <p class="page-no" id="pageNo">封面 · 第 0 页</p>
+      <blockquote id="pageText" aria-live="polite">封面没有书名。只有一块干了的、暗红色的手印。大小和您的手一样。<small>——它已经等您很久了。</small></blockquote>
+    </div>
+    <div class="book-actions">
+      <button id="nextPage" type="button">翻开下一页 →</button>
+      <a id="climbBack" class="backlink" data-return href="../home.html" hidden>合上，往回爬 →</a>
+    </div>
+    <p class="afterword" id="afterword">每翻一页，都会有一小片纸被咽下去。<br>您听得到。如果您还没有听见，说明它还在尝。</p>
+  </section>
+
+  <section class="section prose flesh-gate" id="fleshGate" aria-labelledby="fleshGateTitle" hidden>
+    <p class="kicker">FOUR / 合上之前</p>
+    <h2 id="fleshGateTitle">第一口，几画？</h2>
+    <p class="flesh-gate-mark">它合着嘴，等您报一个数。</p>
+    <form class="flesh-gate-form" id="fleshGateForm" autocomplete="off" novalidate>
+      <label for="fleshGateAnswer" style="position:absolute;left:-9999px">您的回答</label>
+      <input id="fleshGateAnswer" name="fleshGateAnswer" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="画数" aria-describedby="fleshGateOut">
+      <button type="submit">回答</button>
+    </form>
+    <p class="flesh-gate-out" id="fleshGateOut" role="status" aria-live="polite"></p>
+    <p id="fleshDoor" class="other-world" hidden>它把「回」留给您。<br>不是咬不动，是想让您自己回去。<span>这一页到这里，就翻完了。您可以从原路，回临岚市图书馆。</span></p>
+  </section>
+
+  <section class="endnote" aria-label="层末">
+    <p>这一层没有出口。</p>
+    <p>只有「往回爬」。</p>
+    <p class="dim">您爬出去的时候，身上会少一页。<br>本馆不会承认少过。</p>
+    <a class="backlink" id="fleshBack" data-return href="../home.html" hidden>← 往回爬，回临岚市图书馆</a>
+  </section>
+</main>
+<footer class="foot">
+  <span>未编目区 · 食书层</span>
+  <span>本层已从平面图上刮除。本馆无法管理此页。回去后请核对您留下的痕迹。</span>
+</footer>
+<script src="plane-door.js"></script>
+<script src="../assets/js/flesh-puzzle.js"></script>
+<script>
+(function () {
+  'use strict';
+  try { if (window.parent !== window) window.parent.postMessage({ type: 'linlan-view', view: 'flesh' }, '*'); } catch (pe) {}
+  try { if (window.parent !== window) window.parent.postMessage({ type: 'linlan-title', title: document.title }, '*'); } catch (pe2) {}
+  var pages = [
+    { no:'第 1 页', text:'纸是温的。字迹有点湿。您以为那是墨水。', small:'——尝起来像刚写好的。' },
+    { no:'第 2 页', text:'书脊上有一条脉搏。和您的一模一样。', small:'——它数了您半分钟。' },
+    { no:'第 3 页', text:'不要往后翻。', small:'——这一行是刚刚才出现的。' },
+    { no:'第 4 页', text:'您翻页的右手食指被书页含住了。它没有用力。它在尝。', small:'——您的左手还可以翻。它知道。' },
+    { no:'第 5 页', text:'这一页写着您小时候的名字。您从没告诉过任何人。', small:'——别问它怎么知道。' },
+    { no:'第 6 页', text:'它开始读您了。从最后一页往前读。', small:'——它读得很慢。它有耐心。' },
+    { no:'第 7 页', text:'「回」这个字还在。它还没有被嚼碎。', small:'——往回爬。趁它还在嚼别的。' }
+  ];
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  };
+  function flag(k) { return store.get(k) === '1'; }
+  var solved = flag('linlan-flesh-solved');
+  var awake = solved || flag('linlan-flesh-awake');
+  var i = awake ? pages.length - 1 : -1;
+  var no = document.getElementById('pageNo'), txt = document.getElementById('pageText'), page = document.getElementById('bookPage'), next = document.getElementById('nextPage'), back = document.getElementById('climbBack'), after = document.getElementById('afterword');
+  if (!next || !txt || !no) return;
+  var gate = document.getElementById('fleshGate'), gateForm = document.getElementById('fleshGateForm'), gateAnswer = document.getElementById('fleshGateAnswer'), gateOut = document.getElementById('fleshGateOut'), door = document.getElementById('fleshDoor'), bottomBack = document.getElementById('fleshBack');
+  var invites = [];
+  var inviteIds = ['biteInvite', 'panInvite', 'tubeInvite', 'sewInvite'];
+  for (var v = 0; v < inviteIds.length; v++) invites.push(document.getElementById(inviteIds[v]));
+  var RIGHT = '十一画。它第一口咽下的，是「啃」。';
+  var WRONG = '它还在嚼。';
+  var ENDED_AFTERWORD = '书页到头了。下面是封底：一层薄薄的、会呼吸的皮。';
+  function show(el, on) { if (el) el.hidden = !on; }
+  function paintPage(p) {
+    no.textContent = '翻开　·　' + p.no;
+    txt.textContent = p.text;
+    var sm = document.createElement('small'); sm.textContent = p.small; txt.appendChild(sm);
+    if (page) { page.classList.remove('wet-in'); void page.offsetWidth; page.classList.add('wet-in'); }
+  }
+  function sync() {
+    document.body.classList.toggle('awake', awake);
+    document.body.classList.toggle('solved', solved);
+    show(next, !awake);
+    show(gate, awake);
+    for (var n = 0; n < invites.length; n++) show(invites[n], awake && !solved);
+    if (solved) {
+      show(gateForm, false);
+      gateOut.textContent = RIGHT;
+      gateOut.classList.add('is-right');
+      show(door, true);
+      show(back, true);
+      show(bottomBack, true);
+    } else {
+      show(gateForm, true);
+      gateOut.classList.remove('is-right');
+      if (gateOut.textContent === RIGHT) gateOut.textContent = '';
+      show(door, false);
+      show(back, false);
+      show(bottomBack, false);
+    }
+  }
+  if (awake) {
+    i = pages.length - 1;
+    paintPage(pages[i]);
+    if (after) after.textContent = ENDED_AFTERWORD;
+    document.body.classList.add('fully-read');
+  }
+  sync();
+  next.addEventListener('click', function () {
+    if (awake) return;
+    i += 1;
+    if (i >= pages.length) { i = pages.length - 1; return; }
+    var p = pages[i];
+    paintPage(p);
+    document.body.classList.remove('shake'); void document.body.offsetWidth; document.body.classList.add('shake');
+    if (i === pages.length - 1) {
+      awake = true;
+      store.set('linlan-flesh-awake', '1');
+      if (after) after.textContent = ENDED_AFTERWORD;
+      document.body.classList.add('fully-read');
+      sync();
+    }
+  });
+  if (gateForm && gateAnswer && gateOut) gateForm.addEventListener('submit', function (ev) {
+    if (ev && ev.preventDefault) ev.preventDefault();
+    if (solved) return;
+    var F = window.LINLAN_FLESH;
+    var ok = F ? F.isCorrect(gateAnswer.value) : false;
+    if (!ok) { gateOut.textContent = WRONG; return; }
+    solved = true;
+    store.set('linlan-flesh-solved', '1');
+    try { var pending = sessionStorage.getItem('linlan-rift'); if (pending && pending.indexOf('flesh-') === 0) sessionStorage.removeItem('linlan-rift'); } catch (e) {}
+    gateAnswer.value = '';
+    sync();
+  });
+  var links = document.querySelectorAll('[data-return]');
+  for (var k = 0; k < links.length; k++) links[k].addEventListener('click', function (ev) {
+    if (!solved) { if (ev && ev.preventDefault) ev.preventDefault(); return; }
+    document.body.setAttribute('data-leaving', '1');
+    try { sessionStorage.setItem('linlan-returned', '1'); sessionStorage.removeItem('linlan-rift'); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

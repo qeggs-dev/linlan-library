@@ -1,0 +1,265 @@
+{
+  "checks": [
+    {
+      "name": "home editorial sign arms mirror",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 校样批注 → 对页馆 inside iframe; URL unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "initial: story visible, gate/invites/ending hidden; backlink locked; lookBack & blink present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first lookBack: awake saved; gate 「回望您的那一位，坐的是几号椅？」 + 4 invites shown; links/ending still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gate uses number input (numeric, min 0 max 999 step 1); no option / free text",
+      "ok": true,
+      "detail": {
+        "type": "number",
+        "inputmode": "numeric",
+        "min": "0",
+        "max": "999",
+        "step": "1"
+      }
+    },
+    {
+      "name": "no cross-world attribute and no answer leak in visible page before solve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong/empty '2' → only 「她还在看您。」; still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong/empty '4' → only 「她还在看您。」; still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong/empty '0' → only 「她还在看您。」; still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong/empty '' → only 「她还在看您。」; still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "blink after lookBack keeps old 0.4s feedback and gate intact",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh after lookBack keeps awake state: gate and invites visible; ending/back still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-seats invite in band arms only mirror-seats",
+      "ok": true,
+      "detail": "mirror-seats"
+    },
+    {
+      "name": "→ mirror-seats: iframe view + title + data-mirror-room",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-seats clue text present (反座厅 …)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "mirror-seats: image loaded; no input/form; no data-next-world; only data-mirror-back (no home return link)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-seats: pre-solve clue page does not leak final answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-seats back → mirror: awake state remains, gate visible; view saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-bind invite in band arms only mirror-bind",
+      "ok": true,
+      "detail": "mirror-bind"
+    },
+    {
+      "name": "→ mirror-bind: iframe view + title + data-mirror-room",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-bind clue text present (装订台 …)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "mirror-bind: image loaded; no input/form; no data-next-world; only data-mirror-back (no home return link)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-bind: pre-solve clue page does not leak final answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-bind back → mirror: awake state remains, gate visible; view saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-proof invite in band arms only mirror-proof",
+      "ok": true,
+      "detail": "mirror-proof"
+    },
+    {
+      "name": "→ mirror-proof: iframe view + title + data-mirror-room",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-proof clue text present (红笔校样间 …)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "mirror-proof: image loaded; no input/form; no data-next-world; only data-mirror-back (no home return link)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-proof: pre-solve clue page does not leak final answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-proof back → mirror: awake state remains, gate visible; view saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-pupil invite in band arms only mirror-pupil",
+      "ok": true,
+      "detail": "mirror-pupil"
+    },
+    {
+      "name": "→ mirror-pupil: iframe view + title + data-mirror-room",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-pupil clue text present (对瞳室 …)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "mirror-pupil: image loaded; no input/form; no data-next-world; only data-mirror-back (no home return link)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-pupil: pre-solve clue page does not leak final answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror-pupil back → mirror: awake state remains, gate visible; view saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "answer 3 → success text, form hidden, invites hidden, solved saved",
+      "ok": true,
+      "detail": "第三号。回望您的，是校对。"
+    },
+    {
+      "name": "solved: self-contained ending visible; back link unlocked; no data-next-world",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh on solved state stays solved: success/ending/back visible, form/invites hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "solved mirror: back link returns home inside iframe; URL unchanged; view home",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "re-entering from home resets mirror progress (no old unlock / no skip)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror puzzle flow: no pageerrors / console errors / HTTP≥400",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "mirror-seats mobile 390: no overflow, image loaded, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "mirror-bind mobile 390: no overflow, image loaded, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "mirror-proof mobile 390: no overflow, image loaded, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "mirror-pupil mobile 390: no overflow, image loaded, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 46,
+    "pass": 46,
+    "fail": 0
+  }
+}

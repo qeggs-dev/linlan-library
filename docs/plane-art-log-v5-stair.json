@@ -1,0 +1,74 @@
+[
+  {
+    "id": "stair-landing",
+    "ok": true,
+    "usage": {
+      "input_tokens": 150,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 150
+      },
+      "output_tokens": 343,
+      "total_tokens": 493,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2308966
+  },
+  {
+    "id": "stair-lamp",
+    "ok": true,
+    "usage": {
+      "input_tokens": 124,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 124
+      },
+      "output_tokens": 343,
+      "total_tokens": 467,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2068110
+  },
+  {
+    "id": "stair-hand",
+    "ok": true,
+    "usage": {
+      "input_tokens": 137,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 137
+      },
+      "output_tokens": 343,
+      "total_tokens": 480,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2248772
+  },
+  {
+    "id": "stair-gauge",
+    "ok": true,
+    "usage": {
+      "input_tokens": 122,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 122
+      },
+      "output_tokens": 343,
+      "total_tokens": 465,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2224222
+  }
+]

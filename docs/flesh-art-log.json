@@ -1,0 +1,78 @@
+[
+  {
+    "name": "flesh-bite",
+    "ok": true,
+    "usage": {
+      "input_tokens": 277,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 277
+      },
+      "output_tokens": 343,
+      "total_tokens": 620,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2541261,
+    "seconds": 20.2
+  },
+  {
+    "name": "flesh-pan",
+    "ok": true,
+    "usage": {
+      "input_tokens": 201,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 201
+      },
+      "output_tokens": 343,
+      "total_tokens": 544,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2374743,
+    "seconds": 54.5
+  },
+  {
+    "name": "flesh-tube",
+    "ok": true,
+    "usage": {
+      "input_tokens": 179,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 179
+      },
+      "output_tokens": 343,
+      "total_tokens": 522,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2420503,
+    "seconds": 57.7
+  },
+  {
+    "name": "flesh-sew",
+    "ok": true,
+    "usage": {
+      "input_tokens": 197,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 197
+      },
+      "output_tokens": 343,
+      "total_tokens": 540,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2309672,
+    "seconds": 62.3
+  }
+]

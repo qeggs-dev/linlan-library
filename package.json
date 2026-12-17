@@ -1,0 +1,31 @@
+{
+  "name": "linlan-library",
+  "version": "1.9.0",
+  "private": true,
+  "description": "临岚市图书馆 · 刷新才翻页的伪官网（五篇独立小故事 / 四道数字题 38·35·11·3 / 总机对话）",
+  "author": "Qeggs",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test --test-isolation=none \"tests/*.test.mjs\"",
+    "start": "node tools/serve.mjs"
+  },
+  "homepage": "https://qeggs-dev.github.io/linlan-library/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qeggs-dev/linlan-library.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qeggs-dev/linlan-library/issues"
+  },
+  "keywords": [
+    "interactive-fiction",
+    "arg",
+    "puzzle-game",
+    "web-game",
+    "static-site",
+    "github-pages",
+    "chinese-web-novel",
+    "horror",
+    "iframe"
+  ]
+}

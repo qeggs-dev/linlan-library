@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0c08">
+<title>夹层 · 未编目区</title>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<style>
+  :root { --bg:#090b08; --bg2:#11150e; --fg:#d8d8b8; --dim:#a6aa8e; --faint:#858a70; --acid:#d5d986; --amber:#cba965; --hot:#c0603f; --line:rgba(213,217,134,.17); --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace; }
+  * { box-sizing:border-box; }
+  html { background:#090b08; scroll-behavior:smooth; }
+  body { margin:0; min-width:320px; overflow-x:hidden; color:var(--fg); background:linear-gradient(180deg,#0c100a 0%,#090b08 45%,#060806 100%); font-family:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif; line-height:1.9; -webkit-font-smoothing:antialiased; }
+  body::before { content:""; position:fixed; inset:0; z-index:31; pointer-events:none; box-shadow:inset 0 0 150px 45px rgba(0,0,0,.82); }
+  body::after { content:""; position:fixed; inset:0; z-index:30; pointer-events:none; opacity:.3; background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.24) 3px 4px); }
+  a { color:inherit; text-underline-offset:.25em; }
+  a:hover { color:var(--acid); }
+  ::selection { background:var(--acid); color:#0a0d06; }
+  .top { position:relative; z-index:2; display:flex; justify-content:space-between; gap:20px; padding:22px clamp(20px,4vw,54px); border-bottom:1px solid var(--line); color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.14em; line-height:1.8; }
+  .top b { color:var(--fg); font-weight:400; }
+  main { position:relative; z-index:2; }
+  .hero { min-height:92vh; display:flex; align-items:flex-end; position:relative; isolation:isolate; overflow:hidden; padding:clamp(60px,12vh,130px) clamp(20px,6vw,90px) clamp(46px,7vh,90px); border-bottom:1px solid var(--line); }
+  .hero::before { content:""; position:absolute; inset:0; z-index:-2; background:#0a0c08 url("img/stair.jpg") center 55%/cover no-repeat; filter:saturate(.84) brightness(.82) contrast(1.04); transform:scale(1.01); }
+  .hero::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(4,6,3,.32) 0%,rgba(5,8,4,.13) 28%,rgba(7,10,5,.74) 66%,#090b08 100%),linear-gradient(90deg,rgba(4,6,3,.55) 0%,rgba(4,6,3,.08) 64%); }
+  .hero-copy { max-width:980px; }
+  .eyebrow { margin:0 0 10px; color:var(--acid); font-family:var(--mono); font-size:11px; letter-spacing:.25em; }
+  h1 { margin:0; color:#f1f0cf; font-size:clamp(92px,19vw,268px); line-height:1; font-weight:700; letter-spacing:.08em; text-shadow:0 0 50px rgba(213,217,134,.16), 0 3px 0 #202312; }
+  .lede { margin:28px 0 0; color:#e2e0c1; font-size:clamp(20px,2.4vw,32px); line-height:1.72; letter-spacing:.045em; }
+  .hero-note { margin:22px 0 0; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.08em; }
+  .wrap { width:min(100% - 40px,940px); margin-inline:auto; }
+  section.block { padding:clamp(68px,10vh,112px) 0; border-bottom:1px solid var(--line); }
+  .kicker { margin:0 0 11px; color:var(--acid); font-family:var(--mono); font-size:11px; letter-spacing:.22em; }
+  h2 { margin:0 0 24px; color:#eeedcd; font-size:clamp(31px,4.6vw,56px); font-weight:700; line-height:1.4; letter-spacing:.035em; text-wrap:balance; }
+  .copy p { margin:0 0 16px; color:var(--dim); font-size:clamp(16px,1.5vw,19px); line-height:2.05; letter-spacing:.025em; }
+  .copy strong { color:var(--fg); font-weight:400; }
+  .floorplan { margin:31px 0 0; padding:24px 24px 20px; border:1px solid var(--line); background:rgba(14,19,11,.7); font-family:var(--mono); font-size:12px; line-height:2; color:var(--dim); white-space:pre-wrap; overflow-x:auto; }
+  .floorplan b { color:var(--acid); font-weight:400; }
+  .steps { margin:34px 0 0; border:1px solid rgba(213,217,134,.26); background:linear-gradient(180deg,rgba(19,24,13,.86),rgba(9,12,7,.94)); padding:26px clamp(18px,4vw,42px) 28px; position:relative; overflow:hidden; }
+  .steps::after { content:""; position:absolute; left:-8%; right:-8%; bottom:-50px; height:180px; opacity:.5; background:repeating-linear-gradient(90deg,transparent 0 46px,rgba(213,217,134,.12) 46px 47px); clip-path:polygon(0% 100%,100% 100%,100% 0%,88% 0%,88% 20%,76% 20%,76% 40%,64% 40%,64% 60%,52% 60%,52% 80%,40% 80%,40% 100%); pointer-events:none; }
+  .step-head { display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; align-items:baseline; color:var(--dim); font-family:var(--mono); font-size:11px; letter-spacing:.12em; }
+  .step-no { position:relative; display:flex; align-items:baseline; gap:14px; margin:8px 0 5px; color:var(--acid); font-family:Georgia,"Times New Roman",serif; font-size:clamp(110px,19vw,230px); line-height:.95; font-variant-numeric:lining-nums tabular-nums; text-shadow:0 0 45px rgba(213,217,134,.14); }
+  .step-no small { color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:15px; letter-spacing:.15em; }
+  .step-msg { position:relative; min-height:3.6em; margin:8px 0 22px; color:var(--fg); font-size:clamp(18px,1.9vw,24px); line-height:1.85; letter-spacing:.04em; }
+  .steps button { position:relative; z-index:1; }
+  button { border:1px solid var(--dim); background:transparent; color:var(--fg); padding:13px 21px; font:inherit; font-size:14px; letter-spacing:.1em; cursor:pointer; transition:background .2s,color .2s,border-color .2s; }
+  button:hover, button:focus-visible { background:var(--acid); border-color:var(--acid); color:#0c1007; outline:none; }
+  button[disabled] { opacity:.45; cursor:default; }
+  button[disabled]:hover { background:transparent; color:var(--fg); border-color:var(--dim); }
+  .other-world { margin:30px 0 0; padding-top:22px; border-top:1px solid rgba(192,96,63,.52); color:#f0dcc0; font-size:clamp(22px,2.7vw,35px); line-height:1.9; letter-spacing:.045em; }
+  .other-world span { display:block; margin-top:10px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.1em; }
+  .signboard { margin:28px 0 0; padding:18px 22px; border-left:2px solid var(--hot); background:rgba(36,21,12,.36); color:#c8b391; font-size:15px; line-height:1.95; }
+  .end { padding:70px 0 100px; text-align:center; border-bottom:0 !important; }
+  .end p { margin:0; color:var(--dim); font-size:clamp(17px,1.8vw,22px); line-height:2; }
+  .end .small { margin-top:18px; color:var(--faint); font-size:13px; }
+  .backlink { display:inline-block; margin-top:30px; padding-bottom:3px; border-bottom:1px solid var(--dim); color:var(--fg); font-size:18px; letter-spacing:.08em; text-decoration:none; }
+  .backlink:hover { color:var(--acid); border-color:var(--acid); }
+  .foot { position:relative; z-index:2; width:min(100% - 40px,940px); margin:0 auto; padding:24px 0 66px; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; line-height:1.9; letter-spacing:.08em; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  @media (max-width:660px) {
+    .top { flex-direction:column; gap:2px; padding:17px 20px; }
+    .hero { min-height:82vh; padding:56px 20px 44px; }
+    .hero::before { background-position:58% center; }
+    .floorplan { padding:17px 14px 14px; font-size:10.5px; }
+    .step-head { font-size:10px; }
+    .foot { flex-direction:column; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none !important; transition:none !important; } }
+
+  [hidden] { display:none !important; }
+  .stair-invite { margin:28px 0 0; padding-top:20px; border-top:1px solid var(--line); color:#e6e4c2; font-size:clamp(21px,2.4vw,31px); line-height:1.85; letter-spacing:.05em; }
+  .stair-invite span { display:block; margin-top:8px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.12em; }
+  .stair-gate { padding-bottom:100px; }
+  .stair-gate-mark { margin:0 0 8px; color:var(--dim); font-size:15px; letter-spacing:.08em; }
+  .stair-gate-question { margin:22px 0 0; color:#eeedcd; font-size:clamp(30px,4.1vw,54px); line-height:1.55; letter-spacing:.05em; }
+  .stair-gate-form { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .stair-gate-form input { flex:1 1 220px; min-width:0; border:0; border-bottom:1px solid var(--dim); background:transparent; color:var(--fg); padding:12px 4px; font:inherit; font-size:18px; letter-spacing:.06em; outline:none; border-radius:0; }
+  .stair-gate-form input::placeholder { color:var(--faint); }
+  .stair-gate-form input:focus { border-color:var(--acid); }
+  .stair-gate-out { min-height:2.2em; margin:20px 0 0; color:#e6e4c2; font-size:clamp(20px,2vw,26px); line-height:1.85; letter-spacing:.035em; }
+  .stair-gate-out.is-right { color:#f2f0d0; }
+</style>
+</head>
+<body data-plane="stair">
+<header class="top"><span><b>临岚市图书馆</b>　/　本馆无法管理之地</span><span>未编目区　·　夹层</span></header>
+<main>
+  <section class="hero" aria-label="一座老图书馆里向上盘旋的旧楼梯，昏黄偏绿的灯光照着一层层关着的木门，看不到顶端">
+    <div class="hero-copy">
+      <p class="eyebrow">THE MEZZANINE / 楼层之间</p>
+      <h1>夹层</h1>
+      <p class="lede">这栋楼只有三层。<br>您正在走的，是第三层半。</p>
+      <p class="hero-note">没有门牌。没有编号。没有一个地方写着它叫什么。</p>
+    </div>
+  </section>
+
+  <section class="block wrap copy" aria-labelledby="floorTitle">
+    <p class="kicker">01 / 平面图</p>
+    <h2 id="floorTitle">它不在图上。</h2>
+    <p>本馆的平面图画到三层就停了。可是每一段楼梯，都还有下一跑。</p>
+    <p>您数过：一跑是十七级。走到转角，还有一级。<strong>那一级不在图上。</strong></p>
+    <p>白天，它是一道墙。夜里，它是这一页。</p>
+    <div class="floorplan" aria-label="本馆楼层平面图残页"><b>临岚市图书馆　楼层平面图（残）</b>
+    三层　□ 阅览室　□ 闭架书库　□ 编目室
+    二层　□ 第一阅览室　□ 馆长室　□ 自修室
+    一层　□ 大厅　□ 总服务台　□ 报告厅
+    ———— 以下无内容 ————
+    <b>墙缝里有墨迹未干的字：＋ 夹层。</b></div>
+    <p id="gaugeInvite" class="stair-invite" data-inplane-world="stair-gauge" hidden>一跑十七级。走到转角，还有一级。<br><span>把这一页再翻一次，去数一数那多出来的一级。</span></p>
+  </section>
+
+  <section class="block wrap copy" aria-labelledby="stepsTitle">
+    <p class="kicker">02 / 楼梯</p>
+    <h2 id="stepsTitle">再上一级。</h2>
+    <div class="steps">
+      <div class="step-head"><span>本层台阶 / STEP</span><span id="stepLabel">十七级，到顶。</span></div>
+      <div class="step-no"><span id="stepNo">17</span><small>级</small></div>
+      <p class="step-msg" id="stepMsg" role="status" aria-live="polite">一层楼，十七级。您一直这么以为。</p>
+      <button id="climb" type="button">再上一级</button>
+    </div>
+    <p id="landingInvite" class="stair-invite" data-inplane-world="stair-landing" hidden>二十四级之上，没有顶，只有转角。<br><span>把这一页再翻一次，在那一级上站一会儿。</span></p>
+  </section>
+
+  <section class="block wrap copy stair-gate" id="stairGate" aria-labelledby="stairGateTitle" hidden>
+    <p class="kicker">朝下的门</p>
+    <h2 id="stairGateTitle">到门前，左手扶了多久？</h2>
+    <p class="stair-gate-mark">门没有把手，只认一个数。</p>
+    <form class="stair-gate-form" id="stairGateForm" autocomplete="off">
+      <label for="stairGateAnswer" style="position:absolute;left:-9999px">您的回答</label>
+      <input id="stairGateAnswer" name="stairGateAnswer" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="秒数" aria-describedby="stairGateOut">
+      <button type="submit">回答</button>
+    </form>
+    <p class="stair-gate-out" id="stairGateOut" role="status" aria-live="polite"></p>
+    <p id="stairDoor" class="other-world" hidden>门开了。<br>后面仍是一段下行的楼梯，只是这一次，您知道它有多少级了。<span>它不通向别处。您可以沿原路，回临岚市图书馆。</span></p>
+  </section>
+
+  <section class="block wrap copy" aria-labelledby="ruleTitle">
+    <p class="kicker">03 / 夹层的规矩</p>
+    <h2 id="ruleTitle">不要往下数。</h2>
+    <p>灯管每七秒眨一次。每眨一次，扶手就换到另一侧的手里。</p>
+    <p id="lampInvite" class="stair-invite" data-inplane-world="stair-lamp" hidden>每七秒，它就眨一次。<br><span>把这一页再翻一次，抬头看那盏灯。</span></p>
+    <p>您若在楼上听见自己的脚步——那不是回声。<strong>是您已经走过了，又走回来。</strong></p>
+    <p id="handInvite" class="stair-invite" data-inplane-world="stair-hand" hidden>扶手比楼梯更早知道您要往哪边。<br><span>把这一页再翻一次，摸一摸木头上留下的掌纹。</span></p>
+    <div class="signboard">墙上用指甲刻着一行字：<br>「不要再往上。上面还是这里。」</div>
+    <p>下面那层不归本馆管。它很久没有合过嘴。</p>
+  </section>
+
+  <section class="block wrap end" aria-label="夹层尽头">
+    <p>这里没有出口。</p>
+    <p>只有一扇朝下的门。</p>
+    <p class="small">本馆无法管理楼梯。本馆只能提醒您：不要回头看灯。</p>
+    <a class="backlink" id="stairBack" data-return href="../home.html" hidden>沿原路，回临岚市图书馆</a>
+  </section>
+</main>
+<footer class="foot"><span>未编目区 · 夹层</span><span>本层不在平面图上。若您回去后发现少了一枚字，请不要数楼梯。</span></footer>
+<script src="plane-door.js"></script>
+<script src="../assets/js/stair-puzzle.js"></script>
+<script>
+(function () {
+  'use strict';
+  function postView() {
+    try {
+      if (window.parent !== window) {
+        window.parent.postMessage({ type: 'linlan-view', view: 'stair' }, '*');
+        window.parent.postMessage({ type: 'linlan-title', title: document.title }, '*');
+      }
+    } catch (pe) {}
+  }
+  postView();
+  window.addEventListener('pageshow', postView);
+
+  var store = { get:function(k){try{return localStorage.getItem(k);}catch(e){return null;}}, set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}} };
+  function flag(k){ return store.get(k) === '1'; }
+  var solved = flag('linlan-stair-solved');
+  var awake = solved || flag('linlan-stair-awake');
+  var n = awake ? 24 : 17, clicks = awake ? 7 : 0;
+  var no = document.getElementById('stepNo'), label = document.getElementById('stepLabel'), msg = document.getElementById('stepMsg'), climb = document.getElementById('climb'), door = document.getElementById('stairDoor');
+  var gate = document.getElementById('stairGate'), gateForm = document.getElementById('stairGateForm'), gateAnswer = document.getElementById('stairGateAnswer'), gateOut = document.getElementById('stairGateOut'), back = document.getElementById('stairBack');
+  var lines = [
+    '十八。多出来的一级，刚才还没有。',
+    '十九。扶手还是温的。',
+    '二十。楼上有人把书合上了。',
+    '二十一。楼上的灯灭了。您的影子还亮着。',
+    '二十二。您听见自己的脚步，从楼上下来了。',
+    '二十三。楼梯在您脚下转了半圈。',
+    '二十四。这里没有顶。只有一扇门，写着「往下」。'
+  ];
+  function show(el, on) { if (el) el.hidden = !on; }
+  function sync() {
+    document.body.classList.toggle('awake', awake);
+    document.body.classList.toggle('solved', solved);
+    var invites = document.querySelectorAll('.stair-invite');
+    for (var i = 0; i < invites.length; i++) invites[i].hidden = !(awake && !solved);
+    show(gate, awake);
+    if (solved) {
+      show(gateForm, false);
+      gateOut.textContent = '三十五秒。门从最后扶栏的那一侧，让开了。';
+      gateOut.classList.add('is-right');
+      show(door, true);
+      show(back, true);
+    } else {
+      show(gateForm, true);
+      gateOut.classList.remove('is-right');
+      if (gateOut.textContent === '三十五秒。门从最后扶栏的那一侧，让开了。') gateOut.textContent = '';
+      show(door, false);
+      show(back, false);
+    }
+    if (climb && awake) climb.disabled = true;
+  }
+  if (awake) {
+    if (no) no.textContent = '24';
+    if (msg) msg.textContent = lines[lines.length - 1];
+    if (label) label.textContent = '24 级。到不了顶。';
+  }
+  sync();
+
+  if (climb) climb.addEventListener('click', function () {
+    if (awake || clicks >= lines.length) return;
+    clicks += 1; n = 17 + clicks;
+    if (no) no.textContent = String(n);
+    if (msg) msg.textContent = lines[clicks - 1];
+    if (label) label.textContent = n + ' 级。' + (clicks === lines.length ? '到不了顶。' : '还没到顶。');
+    if (clicks >= lines.length) {
+      awake = true; store.set('linlan-stair-awake', '1');
+      climb.disabled = true;
+      sync();
+    }
+  });
+
+  if (gateForm && gateAnswer && gateOut) gateForm.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (solved) return;
+    var Z = window.LINLAN_STAIR;
+    var ok = Z ? Z.isCorrect(gateAnswer.value) : false;
+    if (!ok) { gateOut.textContent = '门没有动。'; return; }
+    solved = true; store.set('linlan-stair-solved', '1');
+    gateAnswer.value = '';
+    sync();
+  });
+
+  var links = document.querySelectorAll('[data-return]');
+  for (var j = 0; j < links.length; j++) links[j].addEventListener('click', function () {
+    document.body.setAttribute('data-leaving', '1');
+    try { sessionStorage.setItem('linlan-returned', '1'); sessionStorage.removeItem('linlan-rift'); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>

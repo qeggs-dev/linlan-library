@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#04070c">
+<title>总机 · 未编目区</title>
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<style>
+  :root { --bg:#04070c; --panel:#09111a; --fg:#e7dec9; --dim:#9ba6b0; --faint:#7c8996; --amber:#e6a64f; --red:#cf5442; --line:rgba(231,222,201,.17); --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace; }
+  * { box-sizing:border-box; }
+  html { background:var(--bg); scroll-behavior:smooth; }
+  body { margin:0; min-width:320px; overflow-x:hidden; color:var(--fg); background:radial-gradient(1000px 720px at 80% 0%,#0b1a28 0%,#050b13 52%,#03060a 100%); font-family:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif; line-height:1.9; -webkit-font-smoothing:antialiased; }
+  body::after { content:""; position:fixed; inset:0; z-index:30; pointer-events:none; box-shadow:inset 0 0 150px 45px rgba(0,0,0,.82); }
+  a { color:inherit; text-underline-offset:.25em; }
+  a:hover { color:var(--amber); }
+  ::selection { background:var(--amber); color:#0a0803; }
+  .top { position:relative; z-index:2; display:flex; justify-content:space-between; gap:20px; padding:22px clamp(20px,4vw,54px); border-bottom:1px solid var(--line); color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.14em; line-height:1.8; }
+  .top b { color:var(--fg); font-weight:400; }
+  main { position:relative; z-index:2; }
+  .hero { min-height:88vh; display:flex; align-items:flex-end; position:relative; isolation:isolate; overflow:hidden; padding:clamp(60px,12vh,130px) clamp(20px,6vw,90px) clamp(42px,7vh,88px); border-bottom:1px solid var(--line); }
+  .hero::before { content:""; position:absolute; inset:0; z-index:-2; background:#07111b url("img/echo.jpg") center 54%/cover no-repeat; filter:saturate(.82) brightness(.72); transform:scale(1.015); }
+  .hero::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(2,5,9,.50) 0%,rgba(3,8,14,.22) 30%,rgba(3,8,13,.78) 58%,#04070c 100%),linear-gradient(90deg,rgba(2,5,9,.72) 0%,rgba(2,5,9,.12) 60%,rgba(2,5,9,.3) 100%); }
+  .hero-copy { max-width:960px; }
+  .eyebrow { margin:0 0 10px; color:var(--amber); font-family:var(--mono); font-size:11px; letter-spacing:.26em; }
+  h1 { margin:0; color:#f2e7d1; font-size:clamp(94px,19vw,268px); line-height:1; font-weight:700; letter-spacing:.05em; text-shadow:0 0 45px rgba(230,166,79,.3), 0 2px 0 #2d1c0b; }
+  .lede { margin:30px 0 0; color:#e3d5bb; font-size:clamp(19px,2.3vw,31px); line-height:1.75; letter-spacing:.04em; }
+  .hero-note { margin:22px 0 0; color:var(--amber); font-family:var(--fangsong,"FangSong",serif); font-size:clamp(17px,1.8vw,22px); letter-spacing:.08em; }
+  .wrap { width:min(100% - 40px,940px); margin-inline:auto; }
+  section.block { padding:clamp(68px,10vh,112px) 0; border-bottom:1px solid var(--line); }
+  .kicker { margin:0 0 11px; color:var(--amber); font-family:var(--mono); font-size:11px; letter-spacing:.22em; }
+  h2 { margin:0 0 24px; color:#f0e5cd; font-size:clamp(31px,4.6vw,56px); font-weight:700; line-height:1.4; letter-spacing:.035em; text-wrap:balance; }
+  .copy p { margin:0 0 16px; color:var(--dim); font-size:clamp(16px,1.5vw,19px); line-height:2.05; letter-spacing:.025em; }
+  .copy strong { color:var(--fg); font-weight:400; }
+  .phone { margin:32px 0 0; border:1px solid rgba(230,166,79,.36); background:linear-gradient(180deg,rgba(10,19,29,.94),rgba(5,10,16,.96)); box-shadow:0 30px 80px -30px rgba(0,0,0,.9); position:relative; overflow:hidden; }
+  .phone::before { content:""; position:absolute; inset:0; pointer-events:none; background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.22) 3px 4px); }
+  .phone-top { position:relative; display:flex; justify-content:space-between; gap:16px; padding:13px 20px; border-bottom:1px solid var(--line); color:var(--dim); font-family:var(--mono); font-size:12px; letter-spacing:.08em; }
+  .phone-top .lamp { display:inline-block; width:7px; height:7px; margin-right:8px; border-radius:50%; background:var(--red); box-shadow:0 0 12px var(--red); }
+  .phone-top .live .lamp { background:var(--amber); box-shadow:0 0 15px var(--amber); }
+  .call-clock { position:relative; margin:0; padding:17px 20px 0; color:var(--amber); font-family:var(--mono); font-size:clamp(32px,4vw,50px); line-height:1.3; letter-spacing:.08em; font-variant-numeric:tabular-nums; }
+  .transcript { position:relative; min-height:160px; padding:6px 20px 15px; }
+  .transcript p { margin:8px 0; color:var(--fg); font-size:clamp(16px,1.55vw,19px); line-height:1.85; }
+  .transcript .quiet { color:var(--faint); font-style:normal; }
+  .transcript .who { display:inline-block; min-width:3.3em; margin-right:10px; color:var(--amber); font-family:var(--mono); font-size:11.5px; letter-spacing:.05em; vertical-align:baseline; }
+  .transcript .him { color:#e1c698; }
+  .transcript .you { color:#b5c2ca; }
+  .transcript p.new { animation:pickup .35s ease-out both; }
+  @keyframes pickup { from { opacity:0; transform:translateY(4px); } to { opacity:1; transform:none; } }
+  .phone-actions { position:relative; display:flex; gap:12px; padding:0 20px 20px; }
+  button { border:1px solid var(--dim); background:transparent; color:var(--fg); padding:13px 21px; font:inherit; font-size:14px; letter-spacing:.1em; cursor:pointer; transition:background .2s,color .2s,border-color .2s; }
+  button:hover, button:focus-visible { background:var(--amber); border-color:var(--amber); color:#110b03; outline:none; }
+  button[disabled] { opacity:.45; cursor:default; }
+  button[disabled]:hover { background:transparent; color:var(--fg); border-color:var(--dim); }
+  #dial { background:var(--amber); border-color:var(--amber); color:#110b03; }
+  #dial:hover { background:#f3c475; border-color:#f3c475; }
+  .after { margin:22px 0 0; color:var(--faint); font-size:13px; line-height:1.95; }
+  .other-world { margin:30px 0 0; padding-top:22px; border-top:1px solid rgba(230,166,79,.35); color:#f0d9b1; font-size:clamp(22px,2.7vw,35px); line-height:1.9; letter-spacing:.045em; }
+  .other-world em { font-style:normal; color:var(--amber); }
+  .other-world span { display:block; margin-top:10px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.1em; }
+  .end { padding:70px 0 100px; text-align:center; border-bottom:0 !important; }
+  .end p { margin:0; color:var(--dim); font-size:clamp(17px,1.8vw,22px); line-height:2; }
+  .end .small { margin-top:20px; color:var(--faint); font-size:13px; }
+  .backlink { display:inline-block; margin-top:30px; padding-bottom:3px; border-bottom:1px solid var(--dim); color:var(--fg); font-size:18px; letter-spacing:.08em; text-decoration:none; }
+  .backlink:hover { color:var(--amber); border-color:var(--amber); }
+  .foot { position:relative; z-index:2; width:min(100% - 40px,940px); margin:0 auto; padding:24px 0 66px; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; line-height:1.9; letter-spacing:.08em; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  @media (max-width:660px) {
+    .top { flex-direction:column; gap:2px; padding:17px 20px; }
+    .hero { min-height:78vh; padding:56px 20px 44px; }
+    .hero::before { background-position:62% center; }
+    .phone-top { padding:11px 15px; font-size:10.5px; }
+    .call-clock { padding:14px 15px 0; }
+    .transcript { padding:4px 15px 12px; }
+    .transcript p { font-size:15.5px; }
+    .phone-actions { padding:0 15px 16px; flex-wrap:wrap; }
+    .foot { flex-direction:column; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none !important; transition:none !important; } }
+
+  [hidden] { display:none !important; }
+  .echo-invite { margin:28px 0 0; padding-top:20px; border-top:1px solid rgba(230,166,79,.35); color:#f0d9b1; font-size:clamp(21px,2.4vw,31px); line-height:1.85; letter-spacing:.045em; }
+  .echo-invite span { display:block; margin-top:8px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.1em; }
+</style>
+</head>
+<body data-plane="echo">
+<header class="top"><span><b>临岚市图书馆</b>　/　本馆无法管理之地</span><span>未编目区　·　总机</span></header>
+<main>
+  <section class="hero" aria-label="一间深夜的旧图书馆电话总机房：木桌上悬着一只电话听筒，墙上是插孔与塞绳，桌后无人的空椅">
+    <div class="hero-copy">
+      <p class="eyebrow">THE SWITCHBOARD / 内线 0000</p>
+      <h1>总机</h1>
+      <p class="lede">本馆没有在线客服。<br>总机自 1998 年起无人值守。</p>
+      <p class="hero-note">……可这条线，一直有人接。</p>
+    </div>
+  </section>
+
+  <section class="block wrap copy" aria-labelledby="roomTitle">
+    <p class="kicker">01 / 交换台</p>
+    <h2 id="roomTitle">总机室在四楼。<br>本馆只有三层。</h2>
+    <p>图书馆的平面图上没有这个房间。电话线却从每一部内线电话里长出来，红的、灰的，最后都汇到这一页。</p>
+    <p>本馆不统计来电，也不保存录音。总机只是把您的声音还给您——<strong>慢半拍</strong>。</p>
+    <p>有时一接起来，对面比您先开口。您会听见自己的下一句话。</p>
+    <p id="wireInvite" class="echo-invite" data-inplane-world="echo-wire" hidden>四楼的配线槽里，红、白、绿、灰的线各去一处。<br><span>把这一页再拨一次，顺着线往上找。</span></p>
+  </section>
+
+  <section class="block wrap" aria-labelledby="callTitle">
+    <p class="kicker">02 / 线路 0000</p>
+    <h2 id="callTitle">现在，拨一号。</h2>
+    <div class="phone">
+      <div class="phone-top"><span id="lineState"><span class="lamp" aria-hidden="true"></span>内线 0000　·　未接通</span><span id="callClock">--:--</span></div>
+      <p class="call-clock" id="bigClock" aria-hidden="true">— —</p>
+      <div class="transcript" id="transcript" role="log" aria-live="polite" aria-label="通话记录"><p class="quiet">听筒里只有电流声。</p></div>
+      <div class="phone-actions"><button id="dial" type="button">拨 0</button><button id="hang" type="button">挂断</button></div>
+    </div>
+    <p class="after">本馆不记录来电者。线路也不记录——它只是记不住。挂断以后，铃声会自己再响。</p>
+    <p id="echoDoor" class="other-world" hidden>听筒里的人轻轻笑了一声：<br>「<em>我在夹层等您。</em>」<br><span>可您放下听筒，线路里只剩下您自己的呼吸。</span></p>
+    <p id="listenInvite" class="echo-invite" data-inplane-world="echo-listen" hidden>慢半拍的那一边，还有半句话没说完。<br><span>把这一页再拨一次，去听音室听清楚。</span></p>
+  </section>
+
+  <section class="block wrap end" aria-label="线路尽头">
+    <p>总机从来不问您是谁。</p>
+    <p>它只是把您的声音，放给下一位拿起听筒的人听。</p>
+    <p class="small">本馆无法管理这条线。本馆也不知道它接去了哪里。</p>
+    <a class="backlink" data-return href="../home.html">挂断，回临岚市图书馆</a>
+  </section>
+</main>
+<footer class="foot"><span>未编目区 · 总机</span><span>内线 0000 不在本馆总机台上。若您回去后发现少了一枚字，请不要问总机。</span></footer>
+<script src="plane-door.js"></script>
+<script>
+(function () {
+  'use strict';
+  function postView() {
+    try {
+      if (window.parent !== window) {
+        window.parent.postMessage({ type: 'linlan-view', view: 'echo' }, '*');
+        window.parent.postMessage({ type: 'linlan-title', title: document.title }, '*');
+      }
+    } catch (pe) {}
+  }
+  postView();
+  window.addEventListener('pageshow', postView);
+  var transcript = document.getElementById('transcript');
+  var dial = document.getElementById('dial');
+  var hang = document.getElementById('hang');
+  var state = document.getElementById('lineState');
+  var bigClock = document.getElementById('bigClock');
+  var callClock = document.getElementById('callClock');
+  var door = document.getElementById('echoDoor');
+  var wireInvite = document.getElementById('wireInvite');
+  var listenInvite = document.getElementById('listenInvite');
+  var CALL_KEY = 'linlan-echo-called';
+  var called = false;
+  try { called = sessionStorage.getItem(CALL_KEY) === '1'; } catch (e0) {}
+  var lines = [
+    ['听筒', '嘟——'],
+    ['听筒', '嘟——'],
+    ['对方', '（接通了。对面没有先开口。）'],
+    ['您', '喂？'],
+    ['对方', '您的声音，和上一位读者一模一样。'],
+    ['您', '上一位读者？'],
+    ['对方', '他刚挂断。他问的，也是同一句。'],
+    ['对方', '1998 年，最后一个值班员离开总机室。她没有注销这条线。'],
+    ['对方', '她只留下一句话：夜里还会有读者打进来。'],
+    ['对方', '本馆不保存通话记录。您说的每一句话，说完就只剩下回声。'],
+    ['您', '那你在哪儿？'],
+    ['对方', '在您的半拍之后。'],
+    ['对方', '总机室在四楼。本馆只有三层。您猜，我在哪一层？'],
+    ['您', '你到底是谁？'],
+    ['对方', '总机不问名字。总机只把声音交给下一个肯接的人。'],
+    ['您', '……还有别的人打过这条线吗？'],
+    ['对方', '有。有人数着一把不挂灯的空椅子。有人说，夹层每下一级正好一秒。有人问，对页的那位为什么总比他先开口。'],
+    ['对方', '还有人说，食书层只剩最后一个字没咽下去。'],
+    ['对方', '本馆不记录您。不记录，不等于没有人听见。'],
+    ['对方', '现在，换您听我说。']
+  ];
+  var idx = 0, startedAt = 0, timer = 0;
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function tick() {
+    var s = Math.floor((Date.now() - startedAt) / 1000);
+    bigClock.textContent = two(Math.floor(s / 60) % 60) + ':' + two(s % 60);
+    callClock.textContent = '通话中　' + two(Math.floor(s / 60) % 60) + ':' + two(s % 60);
+  }
+  function begin() {
+    if (startedAt) return;
+    startedAt = Date.now(); state.classList.add('live');
+    state.innerHTML = '<span class="lamp" aria-hidden="true"></span>内线 0000　·　通话中';
+    tick(); timer = window.setInterval(tick, 1000);
+  }
+  function stopClock() { if (timer) window.clearInterval(timer); timer = 0; startedAt = 0; }
+  function addLine(pair, animate) {
+    var p = document.createElement('p'), who = document.createElement('span'), tx = document.createElement('span');
+    who.className = 'who'; who.textContent = pair[0]; tx.className = pair[0] === '您' ? 'you' : 'him'; tx.textContent = '「' + pair[1] + '」';
+    p.appendChild(who); p.appendChild(tx); if (animate !== false) p.className = 'new';
+    transcript.appendChild(p);
+  }
+  function showInvites(on) {
+    if (wireInvite) wireInvite.hidden = !on;
+    if (listenInvite) listenInvite.hidden = !on;
+  }
+  function finishCall() {
+    if (dial) dial.disabled = true;
+    if (door) door.hidden = false;
+    showInvites(true);
+  }
+  function renderCalled() {
+    if (!transcript) return;
+    transcript.innerHTML = '';
+    for (var i = 0; i < lines.length; i++) addLine(lines[i], false);
+    idx = lines.length;
+    finishCall();
+    state.classList.add('live');
+    state.innerHTML = '<span class="lamp" aria-hidden="true"></span>内线 0000　·　通话结束';
+    bigClock.textContent = '— —'; callClock.textContent = '--:--';
+  }
+  if (called) renderCalled();
+  if (dial && transcript) dial.addEventListener('click', function () {
+    if (idx >= lines.length) return;
+    begin();
+    if (idx === 0) transcript.innerHTML = '';
+    addLine(lines[idx++], true);
+    if (idx >= lines.length) {
+      called = true; try { sessionStorage.setItem(CALL_KEY, '1'); } catch (e1) {}
+      finishCall();
+    }
+  });
+  if (hang) hang.addEventListener('click', function () {
+    stopClock(); idx = 0; called = false; try { sessionStorage.removeItem(CALL_KEY); } catch (e2) {}
+    dial.disabled = false; state.classList.remove('live');
+    state.innerHTML = '<span class="lamp" aria-hidden="true"></span>内线 0000　·　已挂断';
+    bigClock.textContent = '— —'; callClock.textContent = '--:--';
+    if (door) door.hidden = true; showInvites(false);
+    transcript.innerHTML = '<p class="quiet">您挂断了。铃声又响了一声。</p>';
+  });
+  var links = document.querySelectorAll('[data-return]');
+  for (var j = 0; j < links.length; j++) links[j].addEventListener('click', function () {
+    document.body.setAttribute('data-leaving', '1');
+    try { sessionStorage.setItem('linlan-returned', '1'); sessionStorage.removeItem('linlan-rift'); sessionStorage.removeItem(CALL_KEY); } catch (e3) {}
+  });
+})();
+</script>
+</body>
+</html>

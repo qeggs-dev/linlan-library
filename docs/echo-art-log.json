@@ -1,0 +1,40 @@
+[
+  {
+    "name": "echo-listen",
+    "ok": true,
+    "usage": {
+      "input_tokens": 179,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 179
+      },
+      "output_tokens": 343,
+      "total_tokens": 522,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2258862,
+    "seconds": 28.3
+  },
+  {
+    "name": "echo-wire",
+    "ok": true,
+    "usage": {
+      "input_tokens": 176,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 176
+      },
+      "output_tokens": 343,
+      "total_tokens": 519,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2256644,
+    "seconds": 44.9
+  }
+]

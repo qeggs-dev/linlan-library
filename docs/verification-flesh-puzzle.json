@@ -1,0 +1,265 @@
+{
+  "checks": [
+    {
+      "name": "home card arms flesh",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 闭架书库 → 食书层 inside iframe; URL unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "initial: cover page, no gate/invites/ending, both return links locked; next visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "7 turns: page 7 with 「回」 still intact; next hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after page 7: gate 「第一口，几画？」 + 4 inplane invites; awake saved; links/ending still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gate uses number input (numeric, min 0 max 999 step 1); no option / free text",
+      "ok": true,
+      "detail": {
+        "type": "number",
+        "inputmode": "numeric",
+        "min": "0",
+        "max": "999",
+        "step": "1"
+      }
+    },
+    {
+      "name": "no cross-world attribute and no answer leak in visible story before solve",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong/empty '12' → only 「它还在嚼。」; still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong/empty '10' → only 「它还在嚼。」; still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong/empty '37' → only 「它还在嚼。」; still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong/empty '' → only 「它还在嚼。」; still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh after page 7 keeps wake state: page 7 text, gate and invites visible, links still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-bite invite in band arms only flesh-bite",
+      "ok": true,
+      "detail": "flesh-bite"
+    },
+    {
+      "name": "→ flesh-bite: iframe view + title + data-flesh-room",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-bite clue text present (咬痕廊 …)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "flesh-bite: image loaded; no input/form; no data-next-world; only data-flesh-back (no home return link)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-bite: pre-solve clue page does not leak final answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-bite back → flesh: awake state remains, gate still visible; view saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-pan invite in band arms only flesh-pan",
+      "ok": true,
+      "detail": "flesh-pan"
+    },
+    {
+      "name": "→ flesh-pan: iframe view + title + data-flesh-room",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-pan clue text present (反刍盆 …)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "flesh-pan: image loaded; no input/form; no data-next-world; only data-flesh-back (no home return link)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-pan: pre-solve clue page does not leak final answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-pan back → flesh: awake state remains, gate still visible; view saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-tube invite in band arms only flesh-tube",
+      "ok": true,
+      "detail": "flesh-tube"
+    },
+    {
+      "name": "→ flesh-tube: iframe view + title + data-flesh-room",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-tube clue text present (听胃管 …)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "flesh-tube: image loaded; no input/form; no data-next-world; only data-flesh-back (no home return link)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-tube: pre-solve clue page does not leak final answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-tube back → flesh: awake state remains, gate still visible; view saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-sew invite in band arms only flesh-sew",
+      "ok": true,
+      "detail": "flesh-sew"
+    },
+    {
+      "name": "→ flesh-sew: iframe view + title + data-flesh-room",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-sew clue text present (缝字台 …)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "flesh-sew: image loaded; no input/form; no data-next-world; only data-flesh-back (no home return link)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-sew: pre-solve clue page does not leak final answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh-sew back → flesh: awake state remains, gate still visible; view saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "answer 11 → success text, form hidden, invites hidden, solved saved",
+      "ok": true,
+      "detail": "十一画。它第一口咽下的，是「啃」。"
+    },
+    {
+      "name": "solved: self-contained ending visible; both return links unlocked; no data-next-world",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh on solved state stays solved: success/ending/return visible, form/invites hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "solved flesh: back-link returns home in iframe; URL unchanged; view home",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "re-entering from home resets flesh progress (no old unlock / no skip)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh puzzle flow: no pageerrors / console errors / HTTP≥400",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "flesh-bite mobile 390: no overflow, image loaded, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "flesh-pan mobile 390: no overflow, image loaded, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "flesh-tube mobile 390: no overflow, image loaded, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "flesh-sew mobile 390: no overflow, image loaded, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 46,
+    "pass": 46,
+    "fail": 0
+  }
+}

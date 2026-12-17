@@ -1,0 +1,354 @@
+{
+  "checks": [
+    {
+      "name": "refresh rotation 1→5→1",
+      "ok": true,
+      "detail": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "1"
+      ]
+    },
+    {
+      "name": "five forced editions",
+      "ok": true,
+      "detail": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "five distinct lead marks",
+      "ok": true,
+      "detail": [
+        "听",
+        "班",
+        "请",
+        "铃",
+        "值"
+      ]
+    },
+    {
+      "name": "lead mark is first char of headline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "five unique hero titles",
+      "ok": true,
+      "detail": [
+        "让阅读成为日常",
+        "书有归处，人有静时",
+        "一座城，一盏灯，一本书",
+        "有书，有灯，有临岚",
+        "书香临岚 · 阅见四季"
+      ]
+    },
+    {
+      "name": "five unique book sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "five unique duty log labels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "five unique notice sets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "one h1 per edition",
+      "ok": true,
+      "detail": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "no horizontal overflow desktop",
+      "ok": true,
+      "detail": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "search finds book + says unrecorded",
+      "ok": true,
+      "detail": {
+        "hidden": false,
+        "n": 1,
+        "note": "共 1 条结果　·　本次检索未被记录　·　检索历史：0 条",
+        "heading": "检索结果 · 「临岚风物志」"
+      }
+    },
+    {
+      "name": "search no-result text",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "search panel closes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "FAQ details opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "feedback ignored (箱不开)",
+      "ok": true,
+      "detail": "已投入。该意见箱自 2003 年 10 月 1 日起不再开启，本馆不会阅读您的留言。"
+    },
+    {
+      "name": "feedback textarea cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "night clock cycles through 7 stages",
+      "ok": true,
+      "detail": [
+        "21:00",
+        "21:10",
+        "22:00",
+        "23:00",
+        "00:00",
+        "03:00",
+        "04:00"
+      ]
+    },
+    {
+      "name": "last hours step active",
+      "ok": true,
+      "detail": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "name": "7 hour dots exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "audio API debug values",
+      "ok": true,
+      "detail": {
+        "numbers": [
+          3,
+          1,
+          5,
+          2,
+          4
+        ],
+        "code": "2741",
+        "groups": [
+          "..---",
+          "--...",
+          "....-",
+          ".----"
+        ],
+        "enabled": true
+      }
+    },
+    {
+      "name": "sound default enabled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sound toggle aria default",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scale starts",
+      "ok": true,
+      "detail": {
+        "playing": true,
+        "cue": "scale",
+        "durationMs": 3360
+      }
+    },
+    {
+      "name": "scale completes and status says finished",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "closing music starts",
+      "ok": true,
+      "detail": {
+        "playing": true,
+        "cue": "closing"
+      }
+    },
+    {
+      "name": "closing music completes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bell starts",
+      "ok": true,
+      "detail": "bell"
+    },
+    {
+      "name": "bell completes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mute works",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mute persists off",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "muted play gives closed hint",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "unmute works + removes off",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no floating dock/hint; sound switch is inline in topline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "receipt hidden before code",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wrong code response 2740",
+      "ok": true,
+      "detail": "取书码不正确。"
+    },
+    {
+      "name": "wrong code response 1958",
+      "ok": true,
+      "detail": "取书码不正确。"
+    },
+    {
+      "name": "correct code opens receipt",
+      "ok": true,
+      "detail": "取书码正确。闭架书库第 2741 号柜已打开。"
+    },
+    {
+      "name": "receipt no = 2741",
+      "ok": true,
+      "detail": "2741"
+    },
+    {
+      "name": "ending dialog opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ending contains 12 rules + coda + footnote",
+      "ok": true,
+      "detail": {
+        "rules": 12
+      }
+    },
+    {
+      "name": "ending dialog closes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no duplicate ids",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "all internal anchors resolve",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "no pageerrors/console errors on desktop flow",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "no >=400 responses on desktop flow",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "all images loaded after scroll",
+      "ok": true,
+      "detail": [
+        {
+          "src": "assets/img/hero-reading-room.jpg",
+          "ok": true,
+          "w": 1439
+        },
+        {
+          "src": "assets/img/closed-stacks.jpg",
+          "ok": true,
+          "w": 1439
+        }
+      ]
+    },
+    {
+      "name": "mobile no horizontal overflow (top)",
+      "ok": true,
+      "detail": {
+        "cw": 390,
+        "sw": 390,
+        "h": 17235,
+        "innerW": 390
+      }
+    },
+    {
+      "name": "mobile no horizontal overflow (scroll)",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "mobile no page errors",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 49,
+    "pass": 49,
+    "fail": 0
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "checks": [
+    {
+      "name": "home contact invitation arms echo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 联系我们 → 总机 in iframe; URL unchanged",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/"
+    },
+    {
+      "name": "echo initial: no question input/form, dial enabled, hang/back link visible; ending + invites hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "echo has no data-next-world portal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "twenty 拨 0 → 20-line detailed dialogue (1998/switched board/other planes/worldview)",
+      "ok": true,
+      "detail": "里还会有读者打进来。」\n\n对方「本馆不保存通话记录。您说的每一句话，说完就只剩下回声。」\n\n您「那你在哪儿？」\n\n对方「在您的半拍之后。」\n\n对方「总机室在四楼。本馆只有三层。您猜，我在哪一层？」\n\n您「你到底是谁？」\n\n对方「总机不问名字。总机只把声音交给下一个肯接的人。」\n\n您「……还有别的人打过这条线吗？」\n\n对方「有。有人数着一把不挂灯的空椅子。有人说，夹层每下一级正好一秒。有人问，对页的那位为什么总比他先开口。」\n\n对方「还有人说，食书层只剩最后一个字没咽下去。」\n\n对方「本馆不记录您。不记录，不等于没有人听见。」\n\n对方「现在，换您听我说。」"
+    },
+    {
+      "name": "after line 20: dial disabled, ending + two subpage invites visible; hang still available",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "echo ending is self-contained (no cross-world data attr); both invites are internal views only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "same-tab refresh keeps finished call: 20 lines, invites + ending visible, dial disabled, URL same",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "挂断 clears transcript/ending/invites and unlocks dial; called-state removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after hang, first dial gives only the dial tone again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "redial completes 20 lines again and brings the two invitations back",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "wireInvite in band arms echo-wire only",
+      "ok": true,
+      "detail": "echo-wire"
+    },
+    {
+      "name": "总机 → 四楼配线槽 via in-page invitation (URL unchanged; title follows)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "配线槽 page has all five labelled lines to other planes + worldview",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "配线槽: image loaded, no form/answer input, no next-world, back + hang links always visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "echo-wire back → echo: URL same, completed call still there (20 lines/called state)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "listenInvite in band arms echo-listen only",
+      "ok": true,
+      "detail": "echo-listen"
+    },
+    {
+      "name": "总机 → 慢半拍听音室 via in-page invitation (URL unchanged; title follows)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "听音室 page: four detailed call records + other-level notes + worldview",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "听音室: image loaded, no form/answer input, no next-world, back + hang links always visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "听音室可以直接挂断回馆：home in iframe, URL same, called state cleared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "echo story flow: no pageerrors / console errors / HTTP≥400",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "echo mobile 390: no horizontal overflow, images loaded, no errors",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "echo-wire mobile 390: no horizontal overflow, images loaded, no errors",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "echo-listen mobile 390: no horizontal overflow, images loaded, no errors",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 25,
+    "pass": 25,
+    "fail": 0
+  }
+}

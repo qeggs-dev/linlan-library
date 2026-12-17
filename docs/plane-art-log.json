@@ -1,0 +1,45 @@
+[
+  {
+    "name": "zero.jpg",
+    "ok": true,
+    "usage": {
+      "input_tokens": 138,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 138
+      },
+      "output_tokens": 343,
+      "total_tokens": 481,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2130435,
+    "seconds": 16.3
+  },
+  {
+    "name": "flesh.jpg",
+    "ok": false,
+    "error": "<HTTPError 500: 'Internal Server Error'>"
+  },
+  {
+    "name": "mirror.jpg",
+    "ok": true,
+    "usage": {
+      "input_tokens": 186,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 186
+      },
+      "output_tokens": 439,
+      "total_tokens": 625,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": null
+      }
+    },
+    "bytes": 1443229,
+    "seconds": 20.4
+  }
+]

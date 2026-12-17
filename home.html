@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="临岚市图书馆官方网站 · 通知公告、馆藏检索与夜间阅览服务。">
+  <meta name="theme-color" content="#f4f0e6">
+  <title>临岚市图书馆 · 第 1 版</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-edition="1">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== 报头 ===== -->
+  <header class="masthead" id="top">
+    <div class="topline">
+      <div class="wrap topline-inner">
+        <span class="topline-left">临岚市公共文化服务门户</span>
+        <span class="topline-right">
+          <span class="topline-date">2026 年 12 月 17 日　星期四</span>
+          <button id="soundToggle" class="sound-toggle topline-sound" type="button" aria-pressed="true" aria-label="声音：开，点击关闭">
+      <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 9.5h4l4-3.5v12l-4-3.5H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path><path class="wave" d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.7a8 8 0 0 1 0 10.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path><path class="mute" d="m15.5 9.5 5 5m0-5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+      <span id="soundLabel">声音：开</span>
+    </button>
+          <span class="topline-links"><a href="#colophon">无障碍浏览</a><a href="#colophon">适老版</a><a href="#colophon">网站地图</a></span>
+        </span>
+      </div>
+    </div>
+
+    <div class="wrap brand-row">
+      <a class="brand" href="#top" aria-label="临岚市图书馆 · 首页">
+        <svg class="brand-seal" viewBox="0 0 96 96" role="img" aria-label="临岚市图书馆馆徽">
+          <circle cx="48" cy="48" r="45" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="48" cy="48" r="39" fill="none" stroke="currentColor" stroke-width="0.75"/>
+          <path d="M24 56c8-4 16-4 24 0 8-4 16-4 24 0v17c-8-4-16-4-24 0-8-4-16-4-24 0Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M48 56v17" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M48 18v12M35 24l5 8M61 24l-5 8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="48" cy="36" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+        </svg>
+        <span class="brand-type">
+          <span class="brand-cn">临岚市图书馆</span>
+          <span class="brand-en">LINLAN MUNICIPAL LIBRARY</span>
+        </span>
+      </a>
+
+      <div class="brand-aside">
+        <form id="searchForm" class="search" role="search" autocomplete="off">
+          <label class="sr-only" for="searchInput">检索馆藏、公告与问答</label>
+          <input id="searchInput" name="q" type="search" placeholder="检索馆藏、公告、问答" maxlength="60">
+          <button type="submit" aria-label="检索">
+            <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span>检索</span>
+          </button>
+        </form>
+        <p class="edition-tag" aria-live="polite">《临图夜读》· 第 <b id="editionNo">1</b> 版</p>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="主导航">
+      <div class="wrap nav-inner">
+        <a href="#top" class="is-current">首页</a>
+        <a href="#notices">通知公告</a>
+        <a href="#stats">本馆数据</a>
+        <a href="#books">本期荐读</a>
+        <a href="#night">闭馆之后</a>
+        <a href="#rules">夜间阅览须知</a>
+        <a href="#faq">常见问题</a>
+        <a href="#night-route">夜巡路线</a>
+        <a href="#contact">联系我们</a>
+      </div>
+    </nav>
+  </header>
+
+  <section id="searchPanel" class="search-panel" aria-labelledby="searchHeading" hidden>
+    <div class="wrap search-panel-inner">
+      <button id="searchClose" class="icon-button" type="button" aria-label="关闭检索结果">×</button>
+      <p class="kicker">站内检索 / SITE SEARCH</p>
+      <h2 id="searchHeading" class="search-heading">检索结果</h2>
+      <div id="searchResults" class="search-results" aria-live="polite"></div>
+      <p id="searchNote" class="search-note"></p>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- ===== 首屏 ===== -->
+    <section id="hero" class="hero" aria-labelledby="heroTitle">
+      <figure class="hero-figure">
+        <img id="heroImage" src="assets/img/hero-reading-room.jpg" srcset="assets/img/hero-reading-room-768.jpg 768w, assets/img/hero-reading-room.jpg 1536w" sizes="100vw" alt="夜里的临岚市图书馆第一阅览室：长桌、台灯与一排排书，座位都空着。" fetchpriority="high" decoding="async">
+        <figcaption>临岚市图书馆 · 第一阅览室　闭馆后</figcaption>
+      </figure>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="wrap hero-content">
+        <p class="hero-kicker">临岚市图书馆 · <span class="hero-season">2026 年度</span></p>
+        <h1 id="heroTitle">让阅读成为日常</h1>
+        <p id="heroSub" class="hero-sub">一馆灯火，满城书香。临岚市图书馆全年免费开放。</p>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#notices">浏览本期公告 <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="#night">闭馆之后</a>
+        </div>
+        <p class="hero-edition">《临图夜读》第 <b id="heroEditionNo">1</b> 版</p>
+      </div>
+      <div class="hero-zero" aria-label="今日到馆 0 人">
+        <span class="hero-zero-label">今日到馆</span>
+        <span class="hero-zero-number">0</span>
+        <span class="hero-zero-unit">人</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>临岚市图书馆全年开放</span><i>·</i><span>夜间阅览室 21:00—次日 09:00</span><i>·</i><span>本馆不统计到馆人数</span><i>·</i><span>本馆不设在线客服</span><i>·</i><span>请读者自行取阅，阅毕归架</span><i>·</i>
+        <span>临岚市图书馆全年开放</span><i>·</i><span>夜间阅览室 21:00—次日 09:00</span><i>·</i><span>本馆不统计到馆人数</span><i>·</i><span>本馆不设在线客服</span><i>·</i><span>请读者自行取阅，阅毕归架</span><i>·</i>
+      </div>
+    </div>
+
+    <!-- ===== 01 通知公告 ===== -->
+    <section id="notices" class="section notices" aria-labelledby="noticesTitle">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">01 / Notices</p>
+          <h2 id="noticesTitle">通知公告</h2>
+          <p class="section-lede">本馆重要通知与活动信息，均在本栏公布。请勿致电询问。</p>
+        </header>
+
+        <div class="notices-layout">
+          <article class="lead-notice" aria-labelledby="leadTitle">
+            <p class="lead-flag">置顶 · 本期头条</p>
+            <h3 class="lead-title" id="leadTitle"><span id="leadChar" class="lead-char">听</span><span id="leadRest">取读者意见 共建书香临岚</span></h3>
+            <p id="leadMeta" class="notice-meta"></p>
+            <div id="leadBody" class="lead-body"></div>
+          </article>
+          <div class="notice-list-wrap">
+            <p class="list-label">更多公告 <span aria-hidden="true">／</span> 按发布时间</p>
+            <ul id="noticeList" class="notice-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 本馆数据 ===== -->
+    <section id="stats" class="stats" aria-labelledby="statsTitle">
+      <div class="wrap">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="kicker">02 / By the numbers</p>
+            <h2 id="statsTitle">本馆数据</h2>
+          </div>
+          <p class="stats-time">数据更新：<span class="update-line">2026-12-17 04:00</span><br>来源：临岚市图书馆读者服务系统</p>
+        </header>
+        <div class="stats-grid" id="statsGrid"></div>
+        <details class="stats-note">
+          <summary>统计口径说明 <span class="chev" aria-hidden="true">＋</span></summary>
+          <div id="statsNote" class="stats-note-body"></div>
+        </details>
+        <p class="stats-whisper">数字数到这里就停了。楼梯没有。<br>若您在楼梯半途把这一页再翻一次，会走进夹层。</p>
+      </div>
+    </section>
+
+    <!-- ===== 03 本期荐读 ===== -->
+    <section id="books" class="section books" aria-labelledby="booksTitle">
+      <div class="wrap">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="kicker">03 / Editor’s shelf</p>
+            <h2 id="booksTitle">本期荐读</h2>
+          </div>
+          <p class="section-lede section-lede--right">本期由第一阅览室为各位读者选书数种。</p>
+        </header>
+        <div id="bookGrid" class="book-grid"></div>
+        <blockquote class="edition-quote">
+          <p id="editionQuote">书在这里。</p>
+          <footer id="editionQuoteSource">—— 本馆馆员寄语</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ===== 04 闭馆之后 ===== -->
+    <section id="night" class="night" aria-labelledby="nightTitle">
+      <div class="wrap night-intro">
+        <p class="kicker">04 / After hours</p>
+        <h2 id="nightTitle">闭馆之后</h2>
+        <p class="night-lede">每天 21:00，本馆闭馆。<br>灯灭了，门合上，读者离开。</p>
+        <p class="night-lede night-lede--strong">但有一间阅览室，从 2008 年起，夜里一直开着。</p>
+      </div>
+
+      <!-- 滚动时钟 -->
+            <figure class="night-photo">
+        <img src="assets/img/closed-stacks.jpg" srcset="assets/img/closed-stacks-768.jpg 768w, assets/img/closed-stacks.jpg 1536w" sizes="100vw" loading="lazy" alt="闭架书库狭长的过道，两侧是旧书架与金属栅栏门，尽头亮着一盏吊灯。">
+        <figcaption>闭架书库 · 过道尽头</figcaption>
+      </figure>
+
+      <div class="hours" id="hours">
+        <div class="hours-sticky" aria-live="off">
+          <div class="hours-inner">
+            <p class="hours-label">今 夜</p>
+            <p class="hours-clock" id="hoursClock">21:00</p>
+            <p class="hours-line" id="hoursLine">闭馆。</p>
+            <div class="hours-dots" id="hoursDots" aria-hidden="true"></div>
+            <p class="hours-caption">向下滚动 · 读过今夜</p>
+          </div>
+        </div>
+        <div class="hours-steps" id="hoursSteps"></div>
+      </div>
+
+      <div class="wrap night-outro">
+        <div class="night-card">
+          <p class="kicker">夜间阅览室 / NIGHT READING ROOM</p>
+          <h3>从 21:00 到次日 09:00</h3>
+          <ul class="night-facts">
+            <li><span>地点</span>本馆一楼东侧</li>
+            <li><span>预约</span>不需要</li>
+            <li><span>证件</span>不需要</li>
+            <li><span>登记</span>不设登记</li>
+          </ul>
+          <p class="night-small">本室不设门禁。灯可以开，也可以不开。</p>
+        </div>
+      </div>
+
+      <!-- 夜间声讯：两条声音线索 -->
+      <div class="after-hours-audio" id="afterHoursAudio">
+        <div class="wrap">
+          <header class="section-head section-head--dark">
+            <p class="kicker">夜间声讯 / Night signal</p>
+            <h2 id="audioTitle">今夜的两个声音</h2>
+            <p class="section-lede">本馆夜间只以声音与外界联络。</p>
+          </header>
+
+          <div class="audio-panels">
+            <article id="music" class="audio-card" aria-labelledby="musicTitle">
+              <p class="audio-index">声讯 一</p>
+              <h3 id="musicTitle">闭馆音乐</h3>
+              <p class="audio-copy">每日 21:00，本馆广播系统播放闭馆音乐。2026 年 12 月修订版由一串唱名组成。</p>
+              <p class="audio-legend">音阶对照　do＝1　re＝2　mi＝3　fa＝4　sol＝5</p>
+              <div class="audio-controls">
+                <button id="playScale" type="button" class="btn btn-ghost btn-on-dark">音阶</button>
+                <button id="playClosing" type="button" class="btn btn-solid btn-on-dark">播放今晚的闭馆音乐</button>
+                <button id="stopAudio" type="button" class="btn btn-ghost btn-on-dark btn-small">停止</button>
+              </div>
+              <p id="musicStatus" class="audio-status" role="status">尚未播放。</p>
+              <div class="audio-meter" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+            </article>
+
+            <article id="bell" class="audio-card" aria-labelledby="bellTitle">
+              <p class="audio-index">声讯 二</p>
+              <h3 id="bellTitle">值班铃</h3>
+              <p class="audio-copy">值班室夜间不接听电话。夜间联络以值班铃鸣响：短响（·）与长响（—）各是一笔，一笔一笔读下去，便得一位数字。</p>
+              <div class="audio-controls">
+                <button id="playBell" type="button" class="btn btn-solid btn-on-dark">试听值班铃</button>
+              </div>
+              <p id="bellStatus" class="audio-status" role="status">尚未播放。</p>
+              <details class="manual-details">
+                <summary>《馆员内务手册》附录 · 铃语数字对照 <span class="chev" aria-hidden="true">＋</span></summary>
+                <div id="morseTable" class="morse-table"></div>
+                <p class="manual-note">短响为 ·（点），长响为 —（划）。一组读完，是一个数字；铃声停处，下一组开始。</p>
+              </details>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 05 夜间阅览须知 + 取书 ===== -->
+    <section id="rules" class="section rules" aria-labelledby="rulesTitle">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">05 / After-hours rules</p>
+          <h2 id="rulesTitle">夜间阅览须知</h2>
+          <p class="section-lede">公开节录。全文收于闭架书库，凭取书码调阅。</p>
+        </header>
+
+        <div class="rules-layout">
+          <div class="rule-list-wrap">
+            <ol id="ruleList" class="rule-list"></ol>
+            <p id="rulesFooter" class="rules-footer"></p>
+          </div>
+
+          <aside class="puzzle" id="puzzle" aria-labelledby="puzzleTitle">
+            <p class="kicker">闭架书库 / Closed stacks</p>
+            <h3 id="puzzleTitle">夜间自助取书</h3>
+            <p class="puzzle-copy">闭架书库于每日 21:00 至次日 09:00 开放自助取书。请写下您的取书码，对应柜门自会打开。</p>
+            <form id="codeForm" class="code-form" autocomplete="off" novalidate>
+              <label for="codeInput">取书码</label>
+              <div class="code-row">
+                <input id="codeInput" name="code" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="————" aria-describedby="codeStatus">
+                <button id="codeSubmit" type="submit" class="btn btn-solid">确认取书</button>
+              </div>
+            </form>
+            <p id="codeStatus" class="code-status" role="status" aria-live="polite"></p>
+            <div id="receipt" class="receipt" hidden>
+              <div class="receipt-head"><span>取书凭条</span><span>NO. 00000000</span></div>
+              <dl class="receipt-fields">
+                <div><dt>柜号</dt><dd id="receiptCode">— —</dd></div>
+                <div><dt>取出</dt><dd id="receiptTitle">《夜间阅览须知》</dd></div>
+                <div><dt>取书人</dt><dd>未登记</dd></div>
+                <div><dt>记录</dt><dd>不保留</dd></div>
+              </dl>
+              <button id="openEnding" type="button" class="btn btn-solid">翻开《夜间阅览须知》</button>
+              <p class="receipt-foot">本凭条不作报销凭证，亦不记入借阅档案。</p>
+            </div>
+            <p class="puzzle-foot">取书码不详者，请读《临图夜读》编辑部的校样批注。</p>
+            <p class="puzzle-whisper">您听见了吗？柜门后有东西在翻书。<br>若在此处再翻一次这一页，它会抬起头。</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 06 常见问题 ===== -->
+    <section id="faq" class="section faq" aria-labelledby="faqTitle">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">06 / Frequently asked</p>
+          <h2 id="faqTitle">常见问题</h2>
+          <p class="section-lede">本馆不设在线客服。以下回答已覆盖常见问题。</p>
+        </header>
+        <div class="faq-layout">
+          <div id="faqList" class="faq-list"></div>
+          <aside class="feedback">
+            <p class="kicker">意见与建议 / Suggestion box</p>
+            <h3>意见箱</h3>
+            <p class="feedback-copy">欢迎写下您的意见。本馆将妥善保管，不予阅读。</p>
+            <form id="feedbackForm">
+              <label class="sr-only" for="feedbackText">您的意见</label>
+              <textarea id="feedbackText" maxlength="200" rows="4" placeholder="请写下您的意见……"></textarea>
+              <button type="submit" class="btn btn-solid">投入意见箱</button>
+            </form>
+            <p id="feedbackStatus" class="feedback-status" role="status" aria-live="polite">意见箱状态：已上锁（2003 年 10 月 1 日起不再开启）</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 夜巡附页：给找不到入口的读者（馆内文件，不是 HUD） ===== -->
+    <section id="night-route" class="section night-route" aria-labelledby="nightRouteTitle">
+      <div class="wrap">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="kicker">巡夜附页 / Night rounds</p>
+            <h2 id="nightRouteTitle">闭馆后的夜巡路线</h2>
+          </div>
+          <p class="section-lede section-lede--right">值班员留，不对外。</p>
+        </header>
+        <p class="night-route-lede">夜里巡馆，若在这些地方读到像是对您说的话，就停一停。让那句话留在眼前，再把同一页翻一次。</p>
+        <ol class="night-route-list">
+          <li><a href="#hourStep4"><span class="route-no">一</span>闭馆之后的钟</a><p>时钟走到 <strong>00:00</strong> 时，旁边会有人说：「另一个世界，零点见。」</p></li>
+          <li><a href="#puzzle"><span class="route-no">二</span>闭架书库 · 夜间自助取书</a><p>白卡下方：「若在此处再翻一次这一页，它会抬起头。」</p></li>
+          <li><a href="#editorial"><span class="route-no">三</span>页脚以下的校样批注</a><p>「我在对面等您。」</p></li>
+          <li><a href="#stats"><span class="route-no">四</span>本馆数据</a><p>统计口径下方：「若您在楼梯半途把这一页再翻一次，会走进夹层。」</p></li>
+          <li><a href="#contact"><span class="route-no">五</span>联系我们</a><p>0000-000000 下方：「我在听筒里等您。把这一页再拨一次，就是通路。」</p></li>
+        </ol>
+        <p class="night-route-small">本馆不另设入口。若在别处读到类似的话，也可以停下来。<br>——《夜班人员便笺》夹页，无编号。</p>
+      </div>
+    </section>
+
+    <!-- ===== 07 联系我们 ===== -->
+    <section id="contact" class="section contact" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <header class="section-head section-head--row">
+          <div>
+            <p class="kicker">07 / Contact</p>
+            <h2 id="contactTitle">联系我们</h2>
+          </div>
+          <p class="section-lede section-lede--right">本馆不设在线客服，电话只接受咨询，不受理投诉。</p>
+        </header>
+        <div class="contact-grid">
+          <dl class="contact-list">
+            <div><dt>地　址</dt><dd>临岚市望水路 17 号</dd></div>
+            <div><dt>邮　编</dt><dd>000000</dd></div>
+            <div><dt>总服务台</dt><dd>0000-000000</dd></div>
+            <div><dt>值班室</dt><dd>一楼 100 室　·　内线 0000</dd></div>
+            <div><dt>开放时间</dt><dd>周二至周日 09:00—21:00<br>夜间阅览室 21:00—次日 09:00</dd></div>
+          </dl>
+          <div class="contact-aside">
+            <span class="stamp">证照齐全<br>收费为零</span>
+            <p class="contact-note">到馆路线：公交 17 路、夜 4 路「图书馆」站下车，沿望水路步行 200 米。<br>本馆不设停车场。夜间无班车。</p>
+          </div>
+        </div>
+        <p class="contact-whisper">总机在夜里不挂线。<br><strong>我在听筒里等您。</strong>——把这一页再拨一次，就是通路。</p>
+      </div>
+    </section>
+
+    <!-- ===== 页脚 ===== -->
+    <footer id="colophon" class="colophon">
+      <div class="wrap">
+        <div class="colophon-top">
+          <div class="colophon-brand">
+            <strong>临岚市图书馆</strong>
+            <span>LINLAN MUNICIPAL LIBRARY</span>
+          </div>
+          <nav class="colophon-links" aria-label="页脚导航">
+            <a href="#top">返回首页</a><a href="#notices">通知公告</a><a href="#faq">常见问题</a><a href="#contact">联系我们</a><a href="#colophon">网站声明</a>
+          </nav>
+        </div>
+        <div class="colophon-meta">
+          <p>主办单位：临岚市图书馆　·　承办单位：临岚市图书馆信息技术部</p>
+          <p>地址：临岚市望水路 17 号　·　邮编：000000　·　总服务台：0000-000000</p>
+          <p>网站标识码：0000000000　·　临ICP备00000000号-1　·　临公网安备 00000000000000 号</p>
+          <p>版权所有 © 临岚市图书馆 1958—2026　·　网站访问量：<b>0</b>　·　当前在线：<b>0</b> 人</p>
+        </div>
+        <p class="colophon-disclaimer">本站为虚构文艺作品，与任何真实机构或个人无关。页面内容、机构名称与电话均为虚构。<br>本馆不统计、不登记读者；阅览痕迹只留在您自己的浏览器（见页尾），不向任何服务器传送。本站不使用 Cookie。</p>
+      </div>
+    </footer>
+
+    <!-- ===== 页脚以下：编务手记 ===== -->
+    <section id="editorial" class="editorial" aria-labelledby="editorialTitle">
+      <div class="wrap editorial-inner">
+        <p class="editorial-eyebrow">—— 页面到此结束 ——</p>
+        <p class="editorial-slip">以下内容不属于对外公开页面</p>
+        <div class="editorial-paper">
+          <header class="editorial-head">
+            <p>《临图夜读》编辑部 · 校样批注</p>
+            <p>第 12 期 · 第 <span class="edition-word">一</span> 版</p>
+          </header>
+          <h2 id="editorialTitle">字在眉头。</h2>
+          <div class="editorial-copy">
+            <p>每一版，只取头条眉心上的一字。</p>
+            <p>别按版次读。<br>先听「闭馆音乐」：一个音，一位数。<br>do＝1　re＝2　mi＝3　fa＝4　sol＝5。</p>
+            <p>跟着声音的先后走，把那些字领回一句话里。</p>
+            <p>它会告诉你，还缺哪一声。</p>
+          </div>
+          <p class="editorial-sign" id="editorialSign">—— 责编　未署名</p>
+          <p class="editorial-note">钟响以后，才听得见；须知背后，才取得到。</p>
+          <p class="editorial-note">这一页不止一张。重新推门，纸会换。</p>
+          <p class="editorial-whisper">我在对面等您。</p>
+        </div>
+
+
+        <!-- 馆务会纪要：无法理解的缺失 -->
+        <aside class="anomaly-note" aria-labelledby="anomalyTitle">
+          <p class="anomaly-kicker">无编号文件 · 馆务会纪要（第 4 次）· 节选</p>
+          <h3 id="anomalyTitle">关于本馆网页文字无故缺失的报告</h3>
+          <div class="anomaly-copy">
+            <p>近月，本馆网页有多处文字在无人操作时自行消失。没有账号被登录，没有记录被修改。没有人知道它们去了哪里。页尾的「阅览痕迹」有时也会淡去一格。</p>
+            <p>本馆不能理解这件事。它没有看任何人，也不接受询问。它只是从某个本馆管不到的地方经过，顺手带走了一点字。若您核对时发现页尾少了一个字——那是它做的。本馆不负责找回。</p>
+            <p>馆务会已确认：有些位置不归本馆管。它们没有门牌，也不在目录里。本馆不指给您看。</p>
+            <p>若您在那种地方重新推门进来，本馆将无法确认进来的是不是您。也许那边有别的阅览室。也许没有。</p>
+          </div>
+          <p class="anomaly-sign">临岚市图书馆馆务会</p>
+        </aside>
+
+        <!-- 值班日志（每版不同） -->
+        <section id="log" class="duty-log" aria-labelledby="dutyTitle">
+          <header class="duty-head">
+            <p class="kicker">夜班值守记录 / Night duty log</p>
+            <h3 id="dutyTitle">第 1 时段 · 00:00—06:00</h3>
+            <p class="duty-meta">记录人：值班员 000　·　本页不归档</p>
+          </header>
+          <div id="dutyLog" class="duty-lines"></div>
+          <p class="duty-foot">本记录为馆内工作日志，不属于对外公开信息。</p>
+        </section>
+
+        <!-- 阅览痕迹（只在本机） -->
+        <div id="tracePanel" class="trace-panel" aria-labelledby="traceTitle">
+          <p class="kicker">阅览痕迹 / Your traces</p>
+          <h3 id="traceTitle">您留下的痕迹</h3>
+          <p class="trace-lede">本馆不记录您。下面这些，只留在您自己的浏览器里。</p>
+          <div id="traceSeals" class="trace-seals" aria-label="已读的痕迹"></div>
+          <p id="traceHeard" class="trace-heard"></p>
+          <p id="traceStatus" class="trace-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 结局 ===== -->
+  <dialog id="endingDialog" class="ending" aria-labelledby="endingTitle">
+    <div class="ending-inner">
+      <button id="endingClose" class="ending-close" type="button" aria-label="合上《夜间阅览须知》">合上</button>
+      <p class="ending-stamp" id="endingStamp">闭架书库 · 内部资料</p>
+      <h2 id="endingTitle">夜间阅览须知</h2>
+      <p class="ending-sub">临岚市图书馆　编　·　闭架书库藏本　·　不列入馆藏</p>
+      <div id="endingBody" class="ending-body"></div>
+      <p class="ending-return">阅毕请放回原处，随手关灯。</p>
+      <p class="ending-sign">临岚市图书馆</p>
+    </div>
+  </dialog>
+
+
+
+
+  <noscript><p style="padding:24px;text-align:center">本站的版次切换与夜间声讯需要启用 JavaScript。</p></noscript>
+
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/rift.js"></script>
+  <script src="assets/js/audio.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

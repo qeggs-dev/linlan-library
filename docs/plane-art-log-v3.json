@@ -1,0 +1,40 @@
+[
+  {
+    "id": "echo",
+    "ok": true,
+    "usage": {
+      "input_tokens": 189,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 189
+      },
+      "output_tokens": 343,
+      "total_tokens": 532,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2216930,
+    "seconds": 62
+  },
+  {
+    "id": "stair",
+    "ok": true,
+    "usage": {
+      "input_tokens": 161,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 161
+      },
+      "output_tokens": 343,
+      "total_tokens": 504,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2470223,
+    "seconds": 60
+  }
+]

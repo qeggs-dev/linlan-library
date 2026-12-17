@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#050505">
+<title>第 0 位读者 · 未编目区</title>
+<style>
+  :root { --bg:#050505; --fg:#dcdad1; --dim:#98968d; --faint:#858379; --line:rgba(220,218,209,.17); --accent:#f0ede1; --red:#c64b34; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; background:var(--bg); }
+  body { margin:0; min-width:320px; overflow-x:hidden; color:var(--fg); background:radial-gradient(1100px 760px at 52% 4%, #151514 0%, #080808 48%, #040404 100%); font-family:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif; line-height:1.9; -webkit-font-smoothing:antialiased; }
+  body::before { content:""; position:fixed; inset:0; z-index:8; pointer-events:none; opacity:.22; background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,0,0,.38) 2px 3px); mix-blend-mode:multiply; }
+  ::selection { background:var(--fg); color:var(--bg); }
+  a { color:inherit; text-underline-offset:.25em; text-decoration-color:var(--faint); }
+  a:hover { color:var(--accent); }
+  .zero-field { position:fixed; inset:0; z-index:0; display:grid; place-items:center; overflow:hidden; pointer-events:none; }
+  .zero-field span { font:400 clamp(320px, 82vw, 1080px)/.7 Georgia, "Times New Roman", serif; letter-spacing:-.08em; color:transparent; -webkit-text-stroke:1px rgba(220,218,209,.105); transform:translate(0, 4vh); user-select:none; }
+  body.awake .zero-field span { color:rgba(220,218,209,.045); -webkit-text-stroke-color:rgba(198,75,52,.5); animation:zero-breathe 5s ease-in-out infinite alternate; }
+  @keyframes zero-breathe { from { transform:translate(0,4vh) scale(1); } to { transform:translate(0,4vh) scale(1.025); } }
+  .bar { position:relative; z-index:2; display:flex; justify-content:space-between; gap:20px; padding:22px clamp(20px,4vw,52px); border-bottom:1px solid var(--line); color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; line-height:1.7; letter-spacing:.14em; }
+  .bar b { color:var(--fg); font-weight:400; letter-spacing:.08em; }
+  main { position:relative; z-index:1; }
+  section { width:min(100% - 40px, 980px); margin-inline:auto; padding:clamp(82px,12vh,144px) 0; border-bottom:1px solid var(--line); }
+  .eyebrow { margin:0 0 20px; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.28em; text-transform:uppercase; }
+  h1,h2 { margin:0; font-weight:400; text-wrap:balance; }
+  h1 { font-size:clamp(58px,10.5vw,162px); line-height:.98; letter-spacing:.02em; color:var(--accent); text-shadow:0 0 45px rgba(240,237,225,.08); }
+  h1 strong { font-family:Georgia,serif; font-weight:400; letter-spacing:-.05em; margin-right:.12em; }
+  .lede { margin:36px 0 0; font-size:clamp(20px,2.3vw,30px); line-height:1.7; color:var(--dim); letter-spacing:.06em; }
+  .hero-meta { display:flex; flex-wrap:wrap; gap:10px 28px; margin:36px 0 0; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.06em; }
+  .hero-meta b { color:var(--accent); font-weight:400; font-family:Georgia,serif; font-size:16px; letter-spacing:0; }
+  .kicker { margin:0 0 10px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.22em; }
+  h2 { color:var(--accent); font-size:clamp(30px,4.6vw,58px); line-height:1.35; letter-spacing:.04em; }
+  p { margin:0 0 16px; }
+  .copy { margin-top:28px; color:var(--dim); font-size:clamp(16px,1.45vw,19px); line-height:2.05; letter-spacing:.025em; }
+  .copy strong { color:var(--fg); font-weight:400; }
+  .counter { display:flex; align-items:flex-end; gap:18px; margin:28px 0 4px; }
+  .counter .n { font:400 clamp(120px,24vw,310px)/.78 Georgia,serif; letter-spacing:-.04em; color:var(--accent); }
+  .counter .unit { padding-bottom:14px; color:var(--dim); font-size:14px; letter-spacing:.1em; }
+  .counter .n[data-pulse="1"] { animation:pulse .34s ease-out; }
+  @keyframes pulse { 50% { color:var(--red); transform:translateX(2px); } }
+  .small { color:var(--faint); font-size:13px; line-height:1.9; letter-spacing:.04em; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; align-items:center; }
+  button { border:1px solid var(--dim); background:transparent; color:var(--accent); padding:13px 22px; font:inherit; font-size:14px; letter-spacing:.12em; cursor:pointer; transition:background .2s,color .2s,border-color .2s; }
+  button:hover, button:focus-visible { background:var(--accent); color:#090909; border-color:var(--accent); outline:none; }
+  button:active { transform:translateY(1px); }
+  .state { min-height:1.8em; margin-top:16px; color:var(--dim); font-size:14px; letter-spacing:.035em; }
+  .other-world { margin:32px 0 0; padding:22px 0 0; border-top:1px solid var(--line); color:var(--accent); font-size:clamp(22px,2.6vw,34px); line-height:1.85; letter-spacing:.055em; }
+  .other-world span { display:block; margin-top:8px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.12em; }
+  body.awake .state { color:#e3cfc2; }
+  .rule-list { counter-reset:r; margin:30px 0 0; padding:0; list-style:none; }
+  .rule-list li { counter-increment:r; display:grid; grid-template-columns:3em 1fr; gap:18px; padding:16px 0; border-bottom:1px solid var(--line); font-size:clamp(17px,1.6vw,21px); color:var(--dim); }
+  .rule-list li::before { content:counter(r,upper-roman) "."; color:var(--faint); font-family:Georgia,serif; font-size:14px; letter-spacing:.05em; }
+  .rule-list li:last-child { color:var(--fg); }
+  .seat { display:grid; grid-template-columns:minmax(0,1fr) minmax(110px,.52fr); gap:40px; align-items:center; }
+  .seat-ring { aspect-ratio:1; border:1px solid var(--line); border-radius:50%; display:grid; place-items:center; position:relative; }
+  .seat-ring::before { content:""; width:38%; height:38%; border:1px solid var(--dim); border-radius:50%; }
+  .seat-ring::after { content:"0"; position:absolute; font:400 clamp(36px,5vw,74px)/1 Georgia,serif; color:var(--faint); }
+  .seat-label { position:absolute; bottom:9%; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:10px; letter-spacing:.2em; }
+  .name-form { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .name-form input { flex:1 1 220px; min-width:0; border:0; border-bottom:1px solid var(--dim); background:transparent; color:var(--fg); padding:12px 4px; font:inherit; font-size:17px; letter-spacing:.06em; outline:none; border-radius:0; }
+  .name-form input::placeholder { color:var(--faint); }
+  .name-form input:focus { border-color:var(--accent); }
+  .name-out { min-height:2.1em; margin-top:14px; color:var(--fg); font-size:17px; }
+  .name-out small { color:var(--faint); font-size:12px; letter-spacing:.08em; }
+  .last { padding-bottom:110px; border-bottom:0; text-align:center; }
+  .last h2 { font-size:clamp(32px,5.3vw,68px); line-height:1.5; }
+  .last .unanswer { margin:22px auto 0; color:var(--faint); font-size:14px; }
+  .return-wrap { position:relative; z-index:2; margin:28px auto 0; width:min(100% - 40px,980px); padding:48px 0 70px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; justify-content:space-between; gap:22px; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; line-height:1.9; letter-spacing:.08em; }
+  .return { display:inline-block; padding-bottom:3px; color:var(--fg); font-family:"Songti SC",serif; font-size:17px; letter-spacing:.09em; text-decoration:none; border-bottom:1px solid var(--dim); }
+  .return:hover { color:var(--red); border-color:var(--red); }
+  .foot { text-align:right; }
+  @media (max-width:650px) {
+    .bar { flex-direction:column; gap:2px; padding:17px 20px; }
+    section { width:min(100% - 40px,980px); padding:68px 0; }
+    .seat { grid-template-columns:1fr; }
+    .seat-ring { width:min(64vw,240px); margin-inline:auto; }
+    .lede { margin-top:26px; }
+    .counter { margin-top:20px; }
+    .counter .unit { padding-bottom:6px; font-size:12px; }
+    .return-wrap { flex-direction:column; gap:16px; }
+    .foot { text-align:left; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none !important; transition:none !important; } }
+
+  .chair { position:relative; z-index:1; width:min(100% - 40px, 1040px); margin:0 auto; padding:0 0 clamp(46px,7vh,80px); }
+  .chair img { display:block; width:100%; height:auto; border:1px solid var(--line); filter:contrast(1.06) brightness(.94); }
+  .chair figcaption { margin-top:10px; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; line-height:1.8; letter-spacing:.08em; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+
+  [hidden] { display:none !important; }
+  button[disabled] { opacity:.4; cursor:default; }
+  .actions button[disabled]:hover { background:transparent; color:var(--accent); border-color:var(--dim); }
+  .zero-invite { margin:28px 0 0; padding-top:20px; border-top:1px solid var(--line); color:var(--accent); font-size:clamp(21px,2.4vw,31px); line-height:1.85; letter-spacing:.05em; }
+  .zero-invite span { display:block; margin-top:8px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.12em; }
+  .gate { padding-bottom:110px; }
+  .gate-mark { margin:0 0 8px; color:var(--dim); font-size:15px; letter-spacing:.08em; }
+  .gate-question { margin:22px 0 0; color:var(--accent); font-size:clamp(27px,3.7vw,46px); line-height:1.6; letter-spacing:.05em; }
+  .gate-form { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .gate-form input { flex:1 1 220px; min-width:0; border:0; border-bottom:1px solid var(--dim); background:transparent; color:var(--fg); padding:12px 4px; font:inherit; font-size:18px; letter-spacing:.06em; outline:none; border-radius:0; }
+  .gate-form input::placeholder { color:var(--faint); }
+  .gate-form input:focus { border-color:var(--accent); }
+  .gate-out { min-height:2.2em; margin:20px 0 0; color:var(--accent); font-size:clamp(20px,2vw,26px); line-height:1.85; letter-spacing:.035em; }
+  .gate-out.is-right { color:#f2ebda; }
+</style>
+</head>
+<body data-plane="zero">
+<div class="zero-field" aria-hidden="true"><span>0</span></div>
+<header class="bar"><span><b>临岚市图书馆</b>　/　本馆无法管理之地</span><span>未编目区　·　0 位读者</span></header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">ZERO READERS / 零点阅览室</p>
+    <h1><strong>0</strong>位读者</h1>
+    <p class="lede">本馆把所有人都数过一遍。得数是您。</p>
+    <p class="hero-meta"><span>在册读者　<b>0</b> 位</span><span>您第 <b id="visitNo">1</b> 次来到这里</span><span>所有人都在，只是不算。</span></p>
+  </section>
+
+  <figure class="chair">
+    <img src="img/zero.jpg" width="1536" height="1024" loading="lazy" alt="漆黑的大厅里，一把空木椅被头顶一束冷光单独照亮">
+    <figcaption><span>0 号座位 · 实际照片</span><span>本馆不承认这一张。</span></figcaption>
+  </figure>
+
+  <section aria-labelledby="countTitle">
+    <p class="kicker">ONE / 在册</p>
+    <h2 id="countTitle">这里有一间阅览室。</h2>
+    <div class="counter"><span class="n" id="inhouse" aria-label="在册读者零位">0</span><span class="unit">位读者 · 今日 · 本月 · 本年 · 一直</span></div>
+    <p class="copy">不是没有人。是有人，但按 <strong>0</strong> 算。<br>椅子坐满了，人数也还是 0。您可以试着登记。</p>
+    <div class="actions"><button id="register" type="button">登记入室</button></div>
+    <p class="state" id="registerMsg" role="status" aria-live="polite">本室不设登记。登记了也一样。您先试试。</p>
+    <p class="small">登记簿第 1 页至第 ∞ 页，全部写着同一个数。</p>
+    <p id="bindInvite" class="zero-invite" data-inplane-world="zero-bind" hidden>登记簿翻到背面了。那儿还有没装订完的。<br><span>把这一页再翻一次，走近那面书架。</span></p>
+  </section>
+
+  <section aria-labelledby="nameTitle">
+    <p class="kicker">TWO / 姓名</p>
+    <h2 id="nameTitle">请写下您的名字。</h2>
+    <p class="copy">本室替您算一算：名字一共几个字。算完就归零。</p>
+    <form class="name-form" id="nameForm" autocomplete="off">
+      <label for="readerName" style="position:absolute;left:-9999px">您的名字</label>
+      <input id="readerName" name="readerName" type="text" maxlength="24" placeholder="您的名字" aria-describedby="nameOut">
+      <button type="submit">交上去</button>
+    </form>
+    <p class="name-out" id="nameOut" role="status" aria-live="polite"></p>
+    <p id="nameInvite" class="zero-invite" data-inplane-world="zero-zero" hidden>「0 个字」不是没有字。是字被收走了。<br><span>把这一页再翻一次，去看那间只收字的屋子。</span></p>
+  </section>
+
+  <section class="seat" aria-labelledby="seatTitle">
+    <div>
+      <p class="kicker">THREE / 座位</p>
+      <h2 id="seatTitle">0 号座位，空着。</h2>
+      <p class="copy">这把椅子从建馆那天起就没有人坐过。<br>您坐下以后，它仍然没有人坐过。<br><br>椅子的影子比椅子慢半秒。<br>您不必回头确认。</p>
+      <p id="seatInvite" class="zero-invite" data-inplane-world="zero-seat" hidden>0 号座位，空着。<br>可椅子记得每一个坐过它的人。<span>把这一页再翻一次，望一眼椅背。</span></p>
+    </div>
+    <div class="seat-ring" aria-hidden="true"><span class="seat-label">SEAT 000</span></div>
+  </section>
+
+  <section aria-labelledby="ruleTitle">
+    <p class="kicker">FOUR / 本室须知</p>
+    <h2 id="ruleTitle">本室只有三条规则。</h2>
+    <ol class="rule-list">
+      <li>本室只有 0 位读者。</li>
+      <li>您不是例外。</li>
+      <li>没有三。</li>
+    </ol>
+    <p class="copy" style="margin-top:28px">本馆的规则在这里不算数。这里的规则只有<br>「没有人」。</p>
+  </section>
+
+  <section class="last" aria-labelledby="lastTitle">
+    <p class="kicker">FIVE / 问题</p>
+    <h2 id="lastTitle">如果这里真的有 0 位读者——<br>正在读这句话的是谁？</h2>
+    <p class="unanswer">不用回答。本室不会记下答案。<br>您在别处多翻的那一页，把您送到了这里。<br>那一页，是您自己翻的。</p>
+  </section>
+
+  <section class="gate" id="zeroGate" aria-labelledby="gateTitle" hidden>
+    <p class="kicker">SIX / 零点放行口</p>
+    <h2 id="gateTitle">零点放行口</h2>
+    <p class="gate-mark">这里不记名字，只记先后。</p>
+    <p class="gate-question" id="gateQuestion">请问，您是第几位？</p>
+    <form class="gate-form" id="gateForm" autocomplete="off">
+      <label for="gateAnswer" style="position:absolute;left:-9999px">您的回答</label>
+      <input id="gateAnswer" name="gateAnswer" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="数字" aria-describedby="gateOut">
+      <button type="submit">回答</button>
+    </form>
+    <p class="gate-out" id="gateOut" role="status" aria-live="polite"></p>
+    <p id="zeroDoor" class="other-world" hidden>您不是第 0 位。<br>您只是从前面的三十七位里，被漏掉的那一位。<span>本馆仍然把您算作 0。可您已经把自己数过了。</span></p>
+  </section>
+</main>
+<div class="return-wrap" id="returnWrap" hidden>
+  <a class="return" data-return href="../home.html">回临岚市图书馆</a>
+  <span>回去以后，请核对您留下的痕迹。<br>本馆说过它不记录您。这里，连说这句话的馆员都没有。</span>
+  <span class="foot">未编目区 · 0 位读者<br>本页不列入馆藏 · 本馆无法管理</span>
+</div>
+<script src="plane-door.js"></script>
+<script src="../assets/js/zero-puzzle.js"></script>
+<script>
+(function () {
+  'use strict';
+  function postView() {
+    try {
+      if (window.parent !== window) {
+        window.parent.postMessage({ type: 'linlan-view', view: 'zero' }, '*');
+        window.parent.postMessage({ type: 'linlan-title', title: document.title }, '*');
+      }
+    } catch (pe) {}
+  }
+  postView();
+  window.addEventListener('pageshow', postView);
+
+  var store = { get:function(k){try{return localStorage.getItem(k);}catch(e){return null;}}, set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}} };
+  function flag(k){ return store.get(k) === '1'; }
+  var solved = flag('linlan-zero-solved');
+  var awake = solved || flag('linlan-zero-awake');
+  var named = solved || flag('linlan-zero-named');
+
+  var visits = parseInt(store.get('linlan-zero-visits') || '0', 10) + 1;
+  if (!isFinite(visits) || visits < 1) visits = 1;
+  store.set('linlan-zero-visits', String(visits));
+  var visitNo = document.getElementById('visitNo'); if (visitNo) visitNo.textContent = String(visits);
+
+  var btn = document.getElementById('register');
+  var msg = document.getElementById('registerMsg');
+  var num = document.getElementById('inhouse');
+  var seatInvite = document.getElementById('seatInvite');
+  var bindInvite = document.getElementById('bindInvite');
+  var nameInvite = document.getElementById('nameInvite');
+  var gate = document.getElementById('zeroGate');
+  var gateForm = document.getElementById('gateForm');
+  var gateAnswer = document.getElementById('gateAnswer');
+  var gateOut = document.getElementById('gateOut');
+  var zeroDoor = document.getElementById('zeroDoor');
+  var returnWrap = document.getElementById('returnWrap');
+
+  var lines = ['登记完成。在册读者：0 位。', '登记完成。在册读者：0 位。', '已经登记 3 次。在册读者：0 位。', '登记完成。在册读者：0 位。', '登记完成。在册读者：0 位。', '已经 6 次了。第 1 位读者始终没有出现。', '已经登记 7 次。在册读者：0 位。登记簿翻到背面了。', '别再登记了。它不会数您。'];
+  var clicks = awake ? 7 : 0;
+
+  function show(el, on) { if (el) el.hidden = !on; }
+  function sync() {
+    document.body.classList.toggle('awake', awake);
+    document.body.classList.toggle('solved', solved);
+    show(bindInvite, awake && !solved);
+    show(seatInvite, awake && !solved);
+    show(nameInvite, named && !solved);
+    show(gate, awake && named);
+    if (solved) {
+      show(gateForm, false);
+      gateOut.textContent = '第三十八位。前三十七位，都算。';
+      gateOut.classList.add('is-right');
+      show(zeroDoor, true);
+      show(returnWrap, true);
+    } else {
+      show(gateForm, true);
+      gateOut.classList.remove('is-right');
+      show(zeroDoor, false);
+      show(returnWrap, false);
+    }
+    if (btn && awake) btn.disabled = true;
+  }
+
+  if (awake) {
+    document.body.classList.add('awake');
+    if (btn) btn.disabled = true;
+    if (msg) msg.textContent = '已经登记 7 次。在册读者：0 位。登记簿翻到背面了。';
+  }
+  if (named) { var nameOut0 = document.getElementById('nameOut'); if (nameOut0) nameOut0.textContent = '名字有效：0 个字。'; }
+  sync();
+
+  if (btn) btn.addEventListener('click', function () {
+    if (awake) return;
+    clicks += 1;
+    var line = lines[Math.min(clicks, lines.length) - 1];
+    if (msg) msg.textContent = line;
+    if (num) { num.setAttribute('data-pulse','1'); window.setTimeout(function(){ num.removeAttribute('data-pulse'); }, 380); }
+    if (clicks >= 7) {
+      awake = true; store.set('linlan-zero-awake', '1');
+      document.body.classList.add('awake');
+      if (btn) btn.disabled = true;
+      sync();
+    }
+  });
+
+  var form = document.getElementById('nameForm');
+  var input = document.getElementById('readerName');
+  var out = document.getElementById('nameOut');
+  if (form && input && out) form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var name = input.value.trim();
+    if (!name) { out.textContent = '没有名字也可以。反正这里查无此人。'; input.focus(); return; }
+    name = name.replace(/[\u0000-\u001f\u007f]/g, '');
+    var count = Array.from(name).length;
+    out.textContent = '查无此人：' + name + '。共 ' + count + ' 个字，已归零。在册读者：0 位。';
+    input.value = '';
+    window.setTimeout(function () {
+      out.textContent = '查无此人：' + name + '。名字有效：0 个字。';
+      named = true; store.set('linlan-zero-named', '1');
+      sync();
+    }, 2800);
+  });
+
+  if (gateForm && gateAnswer && gateOut) gateForm.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (solved) return;
+    var Z = window.LINLAN_ZERO;
+    var ok = Z ? Z.isCorrect(gateAnswer.value) : false;
+    if (!ok) { gateOut.textContent = '查无此位。'; return; }
+    solved = true; store.set('linlan-zero-solved', '1');
+    gateAnswer.value = '';
+    sync();
+  });
+
+  var links = document.querySelectorAll('[data-return]');
+  for (var i = 0; i < links.length; i++) links[i].addEventListener('click', function () {
+    document.body.setAttribute('data-leaving', '1');
+    try { sessionStorage.setItem('linlan-returned', '1'); sessionStorage.removeItem('linlan-rift'); } catch (e) {}
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,403 @@
+{
+  "checks": [
+    {
+      "name": "home has five plane rifts in LINLAN_RIFT (2 new: echo, stair)",
+      "ok": true,
+      "detail": [
+        "zero",
+        "flesh",
+        "mirror",
+        "echo",
+        "stair"
+      ]
+    },
+    {
+      "name": "entry URL is still / (no query/hash)",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/"
+    },
+    {
+      "name": "entry is an iframe shell: home.html is a child frame, not top-level",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/home.html"
+      ]
+    },
+    {
+      "name": "top-level document has iframe #siteFrame and no hint chrome",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "top-level title follows the iframe page",
+      "ok": true,
+      "detail": [
+        "临岚市图书馆 · 第 1 版（0 人在读）",
+        "临岚市图书馆 · 第 1 版（0 人在读）"
+      ]
+    },
+    {
+      "name": "home has no floating hint/toast/dock/sound hint/hint drawer/progress bar",
+      "ok": true,
+      "detail": {
+        "h": false,
+        "t": false,
+        "s": false,
+        "d": false,
+        "hd": false,
+        "hl": false,
+        "pb": false,
+        "flowSound": true
+      }
+    },
+    {
+      "name": "sound switch exists, inline in the masthead (not fixed)",
+      "ok": true,
+      "detail": {
+        "h": false,
+        "t": false,
+        "s": false,
+        "d": false,
+        "hd": false,
+        "hl": false,
+        "pb": false,
+        "flowSound": true
+      }
+    },
+    {
+      "name": "home no longer declares content counts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home keeps no hint data in LINLAN_CONTENT",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "invitation whispers exist (another world at 00:00, 我在对面等您 in editorial)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "boot no page/console/network errors",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "top-level refresh cycles editions 1→5→1 inside the same URL",
+      "ok": true,
+      "detail": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "1"
+      ]
+    },
+    {
+      "name": "view state after cycle is home.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "夜巡路线 exists as an in-world section and a nav link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "夜巡路线 links to the five entry locations",
+      "ok": true,
+      "detail": [
+        "#hourStep4",
+        "#puzzle",
+        "#editorial",
+        "#stats",
+        "#contact"
+      ]
+    },
+    {
+      "name": "夜巡路线 #hourStep4 scrolls its quote into the trigger band → zero",
+      "ok": true,
+      "detail": "zero"
+    },
+    {
+      "name": "夜巡路线 #puzzle scrolls its quote into the trigger band → flesh",
+      "ok": true,
+      "detail": "flesh"
+    },
+    {
+      "name": "夜巡路线 #editorial scrolls its quote into the trigger band → mirror",
+      "ok": true,
+      "detail": "mirror"
+    },
+    {
+      "name": "夜巡路线 #stats scrolls its quote into the trigger band → stair",
+      "ok": true,
+      "detail": "stair"
+    },
+    {
+      "name": "夜巡路线 #contact scrolls its quote into the trigger band → echo",
+      "ok": true,
+      "detail": "echo"
+    },
+    {
+      "name": "夜巡路线 anchor clicks keep the top URL unchanged (no hash)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "00:00 in home arms zero with no visible banner",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 00:00 opens zero in the iframe; address bar unchanged",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/planes/zero.html"
+      ]
+    },
+    {
+      "name": "top-level title follows zero plane",
+      "ok": true,
+      "detail": "第 0 位读者 · 未编目区"
+    },
+    {
+      "name": "zero view is saved for subsequent refresh",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refreshing inside zero stays in zero (visit counter grows); URL unchanged",
+      "ok": true,
+      "detail": [
+        "2",
+        "http://127.0.0.1:4173/"
+      ]
+    },
+    {
+      "name": "zero: after 7 registrations old mirror invitation is gone (self-contained) and internal invitations shown",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero: solved unlocks a self-contained ending (not another plane)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "…zero ending in band does NOT arm mirror or any other plane (no cross-world skip)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero solved: return link brings back home inside iframe; address bar unchanged",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/home.html"
+      ]
+    },
+    {
+      "name": "returning after zero still erases one trace; no toast exists",
+      "ok": true,
+      "detail": {
+        "seen": [
+          2
+        ],
+        "heard": [],
+        "status": "从馆外回来以后，第 1 版的刊头字淡了。它跟着您回来了。"
+      }
+    },
+    {
+      "name": "zero independent-story flow has no errors",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "home puzzle card arms flesh",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at the cabinet card → flesh inside iframe; URL unchanged",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/"
+    },
+    {
+      "name": "flesh now starts locked: gate hidden & both return links hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "solved-flesh shortcut: ending visible & #fleshBack unlocked (full new flow in verify_flesh_puzzle.py)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "back link from flesh returns home via iframe; URL unchanged",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/"
+    },
+    {
+      "name": "home editorial area (where 我在对面等您 lives) arms mirror",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at the editorial area → mirror inside iframe; URL unchanged",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/"
+    },
+    {
+      "name": "mirror now starts locked: gate hidden & back link hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "solved-mirror shortcut: ending visible & #mirrorBack unlocked (full new flow in verify_mirror_puzzle.py)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "back link from mirror returns home; still the same URL",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/"
+    },
+    {
+      "name": "after all that, session view remains home and a reload does not accidentally enter a plane",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "top reload with no armed line reloads home; URL unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "home→flesh→home→mirror→home flow has no errors",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "stats section (floor-number gap) arms stair",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 本馆数据 → 夹层 inside iframe; URL unchanged",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/",
+        "夹层 · 未编目区"
+      ]
+    },
+    {
+      "name": "stair: seventh climb → 24 steps, gate appears, ending hidden, 4 invites shown",
+      "ok": true,
+      "detail": [
+        true,
+        true,
+        4
+      ]
+    },
+    {
+      "name": "stair: solved unlocks a self-contained ending (not 食书层)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "…stair ending in band does NOT arm flesh or any other plane",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "return from solved stair home inside iframe; URL unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "contact section (night switchboard) arms echo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 联系我们 → 总机 inside iframe; URL unchanged",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/",
+        "总机 · 未编目区"
+      ]
+    },
+    {
+      "name": "echo: twenty 拨 0 → 20 transcript lines, clock live, ending + two subpage invites shown, no cross-plane next-world",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "echo: hang resets transcript/ending/invites and re-dial starts again",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "echo: after hang + 19 more dials reaches line 20; ending + invites again, no cross-plane rift",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "echo: listen invitation in band arms echo-listen only (internal subpage)",
+      "ok": true,
+      "detail": "echo-listen"
+    },
+    {
+      "name": "echo ending → return link home; URL unchanged and view home",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stats→stair independent and contact→echo independent flows have no errors",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "anchor navigation happens inside iframe only (top URL/hash unchanged)",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/home.html#notices"
+      ]
+    },
+    {
+      "name": "mobile 390 shell: no horizontal overflow at top",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file:// iframe shell: refresh at 00:00 opens zero and address stays index.html",
+      "ok": true,
+      "detail": "file URL and top URL were the same before and after refresh"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 62,
+    "pass": 62,
+    "fail": 0
+  }
+}

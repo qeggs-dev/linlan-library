@@ -1,0 +1,78 @@
+[
+  {
+    "name": "mirror-seats",
+    "ok": true,
+    "usage": {
+      "input_tokens": 181,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 181
+      },
+      "output_tokens": 343,
+      "total_tokens": 524,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2489842,
+    "seconds": 20.6
+  },
+  {
+    "name": "mirror-bind",
+    "ok": true,
+    "usage": {
+      "input_tokens": 222,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 222
+      },
+      "output_tokens": 343,
+      "total_tokens": 565,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2240271,
+    "seconds": 22.6
+  },
+  {
+    "name": "mirror-proof",
+    "ok": true,
+    "usage": {
+      "input_tokens": 205,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 205
+      },
+      "output_tokens": 343,
+      "total_tokens": 548,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2082113,
+    "seconds": 55.7
+  },
+  {
+    "name": "mirror-pupil",
+    "ok": true,
+    "usage": {
+      "input_tokens": 181,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 181
+      },
+      "output_tokens": 343,
+      "total_tokens": 524,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2090268,
+    "seconds": 61.2
+  }
+]

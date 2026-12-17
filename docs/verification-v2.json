@@ -1,0 +1,534 @@
+{
+  "checks": [
+    {
+      "name": "initial: no rift; no floating hint/toast/dock/hint drawer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "initial: seen contains current edition 1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "position 00:00 arms zero rift",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "00:00 clock is active",
+      "ok": true,
+      "detail": "00:00"
+    },
+    {
+      "name": "00:00 line is the only invitation; no banner or theme label",
+      "ok": true,
+      "detail": "今日到馆。0 人。另一个世界，零点见。"
+    },
+    {
+      "name": "leaving zone clears rift",
+      "ok": true,
+      "detail": [
+        null,
+        null
+      ]
+    },
+    {
+      "name": "puzzle area arms flesh rift; its whisper speaks of turning pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "editorial sign arms mirror rift; its whisper says 我在对面等您",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stats (floor-number gap) arms stair; whisper names 夹层",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "contact (night switchboard) arms echo; whisper says 我在听筒里等您",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "top again: no zone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "memo anchor clicks leave no URL hash residue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after scroll clear: reload stays on main page, no accidental rift",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/home.html?v=1",
+        null
+      ]
+    },
+    {
+      "name": "main page no console/page errors (position detection)",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "zero entry armed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 00:00 lands on zero plane",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/planes/zero.html"
+    },
+    {
+      "name": "zero plane TITLE + h1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero plane image loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "arrival consumed rift flag",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero: 7 registrations still 0; old direct exit is locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero: 7th registration reveals internal invitations, not the old next-world exit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero: name erased to 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero: name settles to 0 个字 and the exit question appears",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero: exit question is simple, zeroDoor still hidden before answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero: wrong answer = 查无此位 only; no door",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero: answer 第三十八位 unlocks the old invitation; solved persisted",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "return from zero erases one trace",
+      "ok": true,
+      "detail": {
+        "seen": [],
+        "heard": [],
+        "status": "从馆外回来以后，第 1 版的刊头字淡了。它跟着您回来了。"
+      }
+    },
+    {
+      "name": "no toast; erased flag + in-page trace message only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "returned flag consumed once",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero flow no page errors",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "flesh entry armed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at puzzle lands on flesh plane",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/planes/flesh.html"
+    },
+    {
+      "name": "flesh plane title/h1/tagline",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh hero background is flesh.jpg",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh: 7 turns reach final page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh: page 7 shows new numeric gate; old climbBack still locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "flesh: answer 11 unlocks self-contained ending and #climbBack",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "return from flesh erases a trace (new edition seen then one erased)",
+      "ok": true,
+      "detail": {
+        "seen": [
+          1
+        ],
+        "heard": [],
+        "status": "从馆外回来以后，第 2 版的刊头字淡了。它跟着您回来了。"
+      }
+    },
+    {
+      "name": "flesh flow no page errors",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "mirror entry armed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at editorial sign lands on mirror plane",
+      "ok": true,
+      "detail": "http://127.0.0.1:4173/planes/mirror.html"
+    },
+    {
+      "name": "mirror plane title/h1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror reads local seen trace without a numeric count",
+      "ok": true,
+      "detail": "读过的版次：第 1 版听　第 2 版班　第 3 版请　"
+    },
+    {
+      "name": "mirror reads local heard trace",
+      "ok": true,
+      "detail": "闭馆音乐、值班铃　　我们替您听过了。"
+    },
+    {
+      "name": "mirror reads last edition 3",
+      "ok": true,
+      "detail": "第 3 版。您以为翻篇了。"
+    },
+    {
+      "name": "mirror elapsed timer runs",
+      "ok": true,
+      "detail": "00:00:01"
+    },
+    {
+      "name": "mirror eye follows pointer",
+      "ok": true,
+      "detail": "translate(23.8px, 0px)"
+    },
+    {
+      "name": "mirror buttons: lookBack / blink answer",
+      "ok": true,
+      "detail": [
+        "您回头了。后面没有东西。我们还在屏幕上。",
+        "您闭了 0.4 秒的眼。我们替您数完了。这已经是第 1 次。"
+      ]
+    },
+    {
+      "name": "mirror live feed records actions",
+      "ok": true,
+      "detail": "00:00:02\n您眨了一下眼。我们看见了。\n00:00:02\n您回头看了看身后。第 1 次。\n00:00:01\n您滚动了 2258 像素。我们跟着您。\n00:00:01\n您的手在屏幕（900，450）。\n00:00:01\n您把视线移到了屏幕正中。\n00:00:00\n您打开了这一页。"
+    },
+    {
+      "name": "mirror image loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror: lookBack reveals numeric gate; old back link still locked before answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mirror: answer 3 unlocks self-contained ending and the return link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "return from mirror erases a trace; edition advanced to 4",
+      "ok": true,
+      "detail": {
+        "seen": [
+          1,
+          3,
+          4
+        ],
+        "heard": [
+          "closing",
+          "bell"
+        ],
+        "status": "从馆外回来以后，第 2 版的刊头字淡了。它跟着您回来了。"
+      }
+    },
+    {
+      "name": "mirror flow no page errors",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "five forced editions fill linlan-seen to 5",
+      "ok": true,
+      "detail": "[1,2,3,4,5]"
+    },
+    {
+      "name": "involuntary erasure after first full set: seen now 4",
+      "ok": true,
+      "detail": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "name": "erasure text uses metaphor (缺了一角), says it did not see you",
+      "ok": true,
+      "detail": "有一条不属于本馆的东西经过了。它没有看见您。第 4 版的刊头字淡了——您抄下的那句话，缺了一角。再翻到那一版，字会回来。"
+    },
+    {
+      "name": "no toast/dock; body erased flag + one ghost seal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "trace seals show 4 seen, no numeric totals in trace panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "same audio cue re-clicked while playing: new run still reports playing",
+      "ok": true,
+      "detail": {
+        "enabled": true,
+        "unlocked": true,
+        "contextState": "running",
+        "ambience": true,
+        "cue": "scale",
+        "playing": true,
+        "durationMs": 3360
+      }
+    },
+    {
+      "name": "finished audio cue is recorded in heard trace after same-cue re-entry",
+      "ok": true,
+      "detail": [
+        [
+          "scale"
+        ],
+        "播放完毕。"
+      ]
+    },
+    {
+      "name": "after trace erasure the 2741 code still opens the receipt",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "after trace erasure the ending dialog still opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "auto-erasure flow no page errors",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "zero desktop: no overflow & no errors; has return link",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "zero mobile 390: no horizontal overflow at 4 depths; no errors",
+      "ok": true,
+      "detail": {
+        "ov": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "flesh desktop: no overflow & no errors; has return link",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "flesh mobile 390: no horizontal overflow at 4 depths; no errors",
+      "ok": true,
+      "detail": {
+        "ov": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "mirror desktop: no overflow & no errors; has return link",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "mirror mobile 390: no horizontal overflow at 4 depths; no errors",
+      "ok": true,
+      "detail": {
+        "ov": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "echo desktop: no overflow & no errors; has return link",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "echo mobile 390: no horizontal overflow at 4 depths; no errors",
+      "ok": true,
+      "detail": {
+        "ov": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "stair desktop: no overflow & no errors; has return link",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "stair mobile 390: no horizontal overflow at 4 depths; no errors",
+      "ok": true,
+      "detail": {
+        "ov": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "five plane titles are distinct",
+      "ok": true,
+      "detail": {
+        "zero": {
+          "title": "第 0 位读者 · 未编目区",
+          "doc": "document.documentElement.scrollWidth-innerWidth"
+        },
+        "flesh": {
+          "title": "食书层 · 未编目区",
+          "doc": "document.documentElement.scrollWidth-innerWidth"
+        },
+        "mirror": {
+          "title": "对页馆 · 未编目区",
+          "doc": "document.documentElement.scrollWidth-innerWidth"
+        },
+        "echo": {
+          "title": "总机 · 未编目区",
+          "doc": "document.documentElement.scrollWidth-innerWidth"
+        },
+        "stair": {
+          "title": "夹层 · 未编目区",
+          "doc": "document.documentElement.scrollWidth-innerWidth"
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 75,
+    "pass": 75,
+    "fail": 0
+  }
+}

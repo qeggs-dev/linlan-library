@@ -1,0 +1,78 @@
+[
+  {
+    "id": "zero-seat",
+    "ok": true,
+    "usage": {
+      "input_tokens": 160,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 160
+      },
+      "output_tokens": 343,
+      "total_tokens": 503,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 1767888,
+    "seconds": 47
+  },
+  {
+    "id": "zero-binding",
+    "ok": true,
+    "usage": {
+      "input_tokens": 172,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 172
+      },
+      "output_tokens": 343,
+      "total_tokens": 515,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 2307592,
+    "seconds": 59
+  },
+  {
+    "id": "zero-light",
+    "ok": true,
+    "usage": {
+      "input_tokens": 165,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 165
+      },
+      "output_tokens": 343,
+      "total_tokens": 508,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 1990523,
+    "seconds": 51
+  },
+  {
+    "id": "zero-zero",
+    "ok": true,
+    "usage": {
+      "input_tokens": 142,
+      "input_tokens_details": {
+        "image_tokens": null,
+        "text_tokens": 142
+      },
+      "output_tokens": 343,
+      "total_tokens": 485,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": null
+      }
+    },
+    "bytes": 1940440,
+    "seconds": 47
+  }
+]

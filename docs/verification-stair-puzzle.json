@@ -1,0 +1,202 @@
+{
+  "checks": [
+    {
+      "name": "home stats section arms stair",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 本馆数据 → 夹层 in iframe; URL constant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "夹层初始：17 级、climb 可按；gate/door/back 锁着；4 邀请尚未出现；正文无答案",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "七次再上一级 → 24 级；gate 出现；四邀请出现；旧门与回馆仍锁",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "题面改为简单数字题：到门前，左手扶了多久？",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "答案是数字输入框而非自由文本/选项",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "四句新邀请都写「把这一页再翻一次」",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "gaugeInvite in center band → linlan-rift stair-gauge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stair-gauge.html：夹层子页载入成功、标题/房名、生图加载",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stair-gauge.html：线索正文齐全、alt 有对应物；正文不泄答案",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "从 刻度阶 沿原级回去 → 夹层；awake 保留；view=stair",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "landingInvite in center band → linlan-rift stair-landing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stair-landing.html：夹层子页载入成功、标题/房名、生图加载",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stair-landing.html：线索正文齐全、alt 有对应物；正文不泄答案",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "从 半级平台 沿原级回去 → 夹层；awake 保留；view=stair",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lampInvite in center band → linlan-rift stair-lamp",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stair-lamp.html：夹层子页载入成功、标题/房名、生图加载",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stair-lamp.html：线索正文齐全、alt 有对应物；正文不泄答案",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "从 七秒灯罩 沿原级回去 → 夹层；awake 保留；view=stair",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "handInvite in center band → linlan-rift stair-hand",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stair-hand.html：夹层子页载入成功、标题/房名、生图加载",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stair-hand.html：线索正文齐全、alt 有对应物；正文不泄答案",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "从 掌纹扶手 沿原级回去 → 夹层；awake 保留；view=stair",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "错答 34 → 只显示「门没有动。」；门与回馆仍锁",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "答对数字 35 → 成功文案；form 收起；stairDoor 与回馆解锁；邀请隐藏；solved 持久",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "解后结局自洽：stairDoor 改为本篇收束，不再是食书层邀请/无 data-next-world",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "解后滚动结局：不再上膛 flesh（独立小故事，不跨位面）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "solved 状态在同一停留内刷新持久：文案/门/回馆仍在，题面表单与邀请隐藏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "解后点回馆链接正常回主页；URL 始终不变",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/home.html"
+      ]
+    },
+    {
+      "name": "整条夹层题流程无 pageerror/console error/≥400",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "stair-landing mobile 390: no overflow, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "stair-lamp mobile 390: no overflow, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "stair-hand mobile 390: no overflow, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "stair-gauge mobile 390: no overflow, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 34,
+    "pass": 34,
+    "fail": 0
+  }
+}

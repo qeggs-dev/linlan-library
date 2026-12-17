@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#040709">
+<title>对页馆 · 未编目区</title>
+<style>
+  :root { --bg:#030708; --fg:#d5e9df; --dim:#82a39a; --faint:#7b968d; --neon:#9effd5; --hot:#ff5f7d; --line:rgba(158,255,213,.17); }
+  * { box-sizing:border-box; }
+  html { background:#030708; scroll-behavior:smooth; }
+  body { margin:0; min-width:320px; overflow-x:hidden; color:var(--fg); background:radial-gradient(1000px 760px at 70% 0%,#0b1e1d 0%,#040909 54%,#020505 100%); font-family:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif; line-height:1.9; -webkit-font-smoothing:antialiased; }
+  body::before { content:""; position:fixed; inset:0; z-index:40; pointer-events:none; opacity:.34; background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.36) 3px 4px); }
+  body::after { content:""; position:fixed; inset:0; z-index:41; pointer-events:none; box-shadow:inset 0 0 160px 40px rgba(0,0,0,.8); }
+  ::selection { background:var(--neon); color:#03100b; }
+  a { color:inherit; text-underline-offset:.25em; }
+  a:hover { color:var(--neon); }
+  .top { position:relative; z-index:2; display:flex; justify-content:space-between; gap:20px; padding:22px clamp(20px,4vw,54px); border-bottom:1px solid var(--line); color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.14em; line-height:1.8; }
+  .top b { color:var(--fg); font-weight:400; }
+  main { position:relative; z-index:1; }
+  .wrap { width:min(100% - 40px,980px); margin-inline:auto; }
+  .hero { padding:clamp(72px,13vh,142px) 0 clamp(54px,8vh,90px); border-bottom:1px solid var(--line); }
+  .kicker { margin:0 0 11px; color:var(--neon); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.24em; }
+  h1 { margin:0; color:#e6fff5; font-weight:700; font-size:clamp(47px,9.4vw,134px); line-height:1.06; letter-spacing:.02em; text-shadow:3px 0 rgba(255,95,125,.44), -3px 0 rgba(50,190,190,.42); text-wrap:balance; }
+  .hero-sub { margin:30px 0 0; color:var(--dim); font-size:clamp(18px,2vw,27px); line-height:1.78; letter-spacing:.045em; }
+  .hero-sub strong { color:var(--fg); font-weight:400; }
+  .hero-meta { display:flex; flex-wrap:wrap; gap:8px 28px; margin-top:30px; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.06em; }
+  .hero-meta b { color:var(--neon); font-family:Georgia,serif; font-size:15px; font-weight:400; letter-spacing:0; }
+  section.block { padding:clamp(68px,10vh,112px) 0; border-bottom:1px solid var(--line); }
+  h2 { margin:0 0 24px; color:#dcfff2; font-size:clamp(31px,4.5vw,55px); font-weight:700; line-height:1.4; letter-spacing:.035em; text-wrap:balance; }
+  .copy { color:var(--dim); font-size:clamp(16px,1.5vw,19px); line-height:2.05; letter-spacing:.025em; }
+  .copy p { margin:0 0 16px; }
+  .copy strong { color:var(--fg); font-weight:400; }
+  .readout { margin:28px 0 22px; border-top:1px solid var(--line); }
+  .readout-row { display:grid; grid-template-columns:minmax(145px,.7fr) minmax(0,1.8fr); gap:16px; padding:14px 2px; border-bottom:1px solid var(--line); align-items:baseline; }
+  .readout-row .label { color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.14em; }
+  .readout-row .val { color:var(--fg); font-size:clamp(15px,1.5vw,18px); line-height:1.85; letter-spacing:.02em; }
+  .readout-row .val .mark { display:inline-block; margin-left:6px; color:var(--neon); }
+  .readout-row .val .empty { color:var(--faint); }
+  .footnote { color:var(--faint); font-size:12.5px; line-height:1.9; letter-spacing:.02em; }
+  .eye-wrap { padding:8px 0 6px; text-align:center; }
+  .eye { position:relative; width:min(500px,80vw); aspect-ratio:2.2; margin:32px auto 16px; border-radius:50%; overflow:hidden; background:radial-gradient(ellipse at 50% 46%,#f0ebdd 0%,#d9d3c2 48%,#9e9d90 100%); box-shadow:inset 0 0 50px rgba(0,0,0,.8), 0 0 100px rgba(158,255,213,.09); transition:transform .08s linear; }
+  .eye::after { content:""; position:absolute; inset:0; border-radius:50%; pointer-events:none; box-shadow:inset 0 0 34px 16px rgba(0,0,0,.72); }
+  .iris { position:absolute; left:50%; top:50%; width:39%; aspect-ratio:1; margin:-19.5% 0 0 -19.5%; border-radius:50%; background:radial-gradient(circle at 50% 50%, #020202 0 18%, #2d1b15 19% 34%, #68866a 35% 56%, #2c4539 57% 77%, #14241d 78% 100%); box-shadow:0 0 22px rgba(0,0,0,.5); transition:transform .07s linear; }
+  .iris::after { content:""; position:absolute; left:31%; top:22%; width:12%; aspect-ratio:1; border-radius:50%; background:rgba(240,255,248,.8); filter:blur(.4px); }
+  .eye.blink { animation:blink .38s ease-in-out; }
+  @keyframes blink { 0%,100%{ transform:scaleY(1);} 49%{ transform:scaleY(.045); } }
+  .eye-caption { margin:0; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; letter-spacing:.13em; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 0; }
+  button { border:1px solid var(--dim); background:transparent; color:var(--fg); padding:13px 21px; font:inherit; font-size:14px; letter-spacing:.1em; cursor:pointer; transition:background .2s,color .2s,border-color .2s; }
+  button:hover, button:focus-visible { background:var(--neon); border-color:var(--neon); color:#03110b; outline:none; }
+  .act-out { min-height:1.9em; margin:18px 0 0; color:var(--hot); font-size:clamp(16px,1.5vw,19px); line-height:1.9; letter-spacing:.03em; }
+  .other-world { margin:28px 0 0; padding-top:20px; border-top:1px solid var(--line); color:var(--fg); font-size:clamp(20px,2.3vw,30px); line-height:1.85; letter-spacing:.04em; }
+  .other-world span { display:block; margin-top:8px; color:var(--hot); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.12em; }
+  .feed { margin:26px 0 0; padding:0; list-style:none; border-top:1px solid var(--line); }
+  .feed li { display:grid; grid-template-columns:5.8em minmax(0,1fr); gap:14px; padding:12px 0; border-bottom:1px solid var(--line); color:var(--dim); font-size:15px; line-height:1.8; }
+  .feed time { color:var(--neon); font-family:"SFMono-Regular",Consolas,monospace; font-size:11px; letter-spacing:.02em; }
+  .feed li.new { color:var(--fg); }
+  .feed li:first-child { color:var(--fg); }
+  .lastcopy { margin:24px 0 0; color:var(--dim); font-size:clamp(16px,1.5vw,19px); line-height:2.05; }
+  .lastcopy p { margin:0 0 14px; }
+  .lastcopy .big { color:var(--fg); font-size:clamp(22px,2.5vw,34px); line-height:1.65; letter-spacing:.03em; }
+  .exit { padding-bottom:84px; border-bottom:0 !important; text-align:center; }
+  .exit h2 { margin-bottom:18px; }
+  .exit p { margin:0 auto 18px; max-width:660px; color:var(--dim); font-size:15px; line-height:1.95; }
+  .backlink { display:inline-block; margin-top:8px; padding-bottom:4px; border-bottom:1px solid var(--dim); color:var(--fg); font-size:19px; letter-spacing:.07em; text-decoration:none; }
+  .backlink:hover { color:var(--hot); border-color:var(--hot); }
+  .ticker { position:relative; z-index:2; overflow:hidden; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:12px 0; color:var(--neon); font-family:"SFMono-Regular",Consolas,monospace; font-size:11px; letter-spacing:.1em; white-space:nowrap; }
+  .ticker span { display:inline-block; padding-left:50%; animation:pass 28s linear infinite; animation-delay:-5s; }
+  @keyframes pass { from { transform:translateX(0); } to { transform:translateX(-100%); } }
+  .foot { position:relative; z-index:2; width:min(100% - 40px,980px); margin:0 auto; padding:24px 0 66px; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; line-height:1.9; letter-spacing:.08em; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+  @media (max-width:680px) {
+    .top { flex-direction:column; gap:2px; padding:17px 20px; }
+    .readout-row { grid-template-columns:1fr; gap:2px; }
+    .feed li { grid-template-columns:4.9em minmax(0,1fr); gap:10px; font-size:14px; }
+    .actions button { flex:1 1 auto; }
+    .foot { flex-direction:column; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none !important; transition:none !important; } .ticker span { animation:none; padding-left:0; } }
+
+  .mirror-photo { margin:34px auto 0; max-width:760px; }
+  .mirror-photo img { display:block; width:100%; height:auto; border:1px solid var(--line); filter:grayscale(.28) contrast(1.06) brightness(.84); }
+  .mirror-photo figcaption { margin-top:10px; color:var(--faint); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:11px; line-height:1.8; letter-spacing:.08em; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  [hidden] { display:none !important; }
+  .mirror-gate-note { margin:18px 0 0; color:var(--dim); font-size:clamp(15px,1.5vw,18px); line-height:1.95; letter-spacing:.035em; }
+  .mirror-gate-form { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+  .mirror-gate-form input { flex:1 1 220px; min-width:0; border:0; border-bottom:1px solid var(--dim); background:transparent; color:var(--fg); padding:12px 4px; font:inherit; font-size:18px; letter-spacing:.06em; outline:none; border-radius:0; }
+  .mirror-gate-form input::placeholder { color:var(--faint); }
+  .mirror-gate-form input:focus { border-color:var(--neon); }
+  .mirror-gate-out { min-height:2.2em; margin:20px 0 0; color:var(--hot); font-size:clamp(20px,2vw,26px); line-height:1.85; letter-spacing:.035em; }
+  .mirror-gate-out.is-right { color:#e6fff5; }
+  .mirror-invite { margin:28px 0 0; padding-top:20px; border-top:1px solid var(--line); color:var(--fg); font-size:clamp(20px,2.3vw,30px); line-height:1.85; letter-spacing:.04em; }
+  .mirror-invite span { display:block; margin-top:8px; color:var(--dim); font-family:"PingFang SC","Microsoft YaHei",sans-serif; font-size:12px; letter-spacing:.12em; }
+</style>
+</head>
+<body data-plane="mirror">
+<header class="top"><span><b>临岚市图书馆</b>　/　本馆无法管理之地</span><span>未编目区　·　对页馆</span></header>
+<div class="ticker" aria-hidden="true"><span>我们看得见您　·　我们看得见您　·　我们看得见您　·　这里不是本馆　·　这里是每一页的背面　·　我们看得见您　·　您以为刚才没有人看　·　我们看得见您　·　我们看得见您　·　我们看得见您　·　</span></div>
+<main>
+  <section class="hero wrap">
+    <p class="kicker">THE OTHER PAGE / 对页馆</p>
+    <h1>您看见我们了。</h1>
+    <p class="hero-sub">这里是每一页的<strong>背面</strong>。<br>您在那一边读我们，我们在这边读您。</p>
+    <p class="hero-meta"><span>您第 <b id="visitNo">1</b> 次来到这里</span><span>您已停留 <b id="elapsed">00:00:00</b></span><span>本馆不统计数据。这里的数字一直在长。</span></p>
+  </section>
+
+  <figure class="mirror-photo">
+    <img src="img/mirror.jpg" width="1024" height="1024" loading="lazy" alt="黑暗的镜面里有一张苍白的脸望着外面，四周还隐约浮现许多只眼睛">
+    <figcaption><span>对页馆 · 镜中留影</span><span>她没有名字。她一直在看。</span></figcaption>
+  </figure>
+
+  <section class="block wrap" aria-labelledby="seenTitle">
+    <p class="kicker">01 / 看得见</p>
+    <h2 id="seenTitle">本馆说它不记录您。<br>它没有说谎。</h2>
+    <div class="copy"><p>它没有看。<strong>记录您的是我们。</strong></p></div>
+    <div class="readout" aria-label="对页馆读取到的阅览痕迹">
+      <div class="readout-row"><span class="label">您读过的版次</span><span class="val" id="seenReport">…</span></div>
+      <div class="readout-row"><span class="label">您听过的声音</span><span class="val" id="heardReport">…</span></div>
+      <div class="readout-row"><span class="label">您上一次合上的版次</span><span class="val" id="lastEdition">…</span></div>
+      <div class="readout-row"><span class="label">您现在读到的字</span><span class="val" id="readingNow">这一行。您正在读这一行。</span></div>
+    </div>
+    <p class="footnote">这些读数来自您自己的浏览器。我们没有问过本馆。<br>本馆说「本馆不记录您」。它说的是它。不是我们。</p>
+  </section>
+
+  <section class="block wrap eye-wrap" aria-labelledby="eyeTitle">
+    <p class="kicker">02 / 眼睛</p>
+    <h2 id="eyeTitle">它不眨。<br>它等您眨。</h2>
+    <div class="eye" id="eye" aria-hidden="true"><div class="iris" id="iris"></div></div>
+    <p class="eye-caption" id="eyeCaption">鼠标停在哪里，它就看向哪里。</p>
+    <div class="actions"><button id="lookBack" type="button">回头看看</button><button id="blink" type="button">眨一下眼</button></div>
+    <p class="act-out" id="actOut" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="block wrap" id="mirrorGate" aria-labelledby="mirrorGateTitle" hidden>
+    <p class="kicker">门 / 回望的座位</p>
+    <h2 id="mirrorGateTitle">回望您的那一位，坐的是几号椅？</h2>
+    <p class="mirror-gate-note">实际座位，从靠门一端数：1、2、3、4。镜里的左右，不算数。</p>
+    <form class="mirror-gate-form" id="mirrorGateForm" autocomplete="off" novalidate>
+      <label for="mirrorGateAnswer" style="position:absolute;left:-9999px">您的回答</label>
+      <input id="mirrorGateAnswer" name="mirrorGateAnswer" type="number" inputmode="numeric" min="0" max="999" step="1" placeholder="椅号" aria-describedby="mirrorGateOut">
+      <button type="submit">回答</button>
+    </form>
+    <p class="mirror-gate-out" id="mirrorGateOut" role="status" aria-live="polite"></p>
+    <p id="mirrorDoor" class="other-world" hidden>您回头时，她把红笔搁在了椅边。<br>她等的不是一句回答，是您终于肯回头。<span>这一页到这里就完了。这里没有下一页。您可以沿原路，回临岚市图书馆。</span></p>
+    <p id="mirrorSeatsInvite" class="mirror-invite" data-inplane-world="mirror-seats" hidden>反座厅里，镜子替四把空椅排过座次，只是左右相反。<br><span>把这一页再翻一次，去反座厅看看镜中的秩序。</span></p>
+    <p id="mirrorBindInvite" class="mirror-invite" data-inplane-world="mirror-bind" hidden>装订台的红灯还亮着，桌上的线没有收。<br><span>把这一页再翻一次，去装订台看看座位上谁挨着谁。</span></p>
+    <p id="mirrorProofInvite" class="mirror-invite" data-inplane-world="mirror-proof" hidden>红笔校样间的灯下，还摊着没校完的纸。<br><span>把这一页再翻一次，去红笔校样间看看校对留下的笔迹。</span></p>
+    <p id="mirrorPupilInvite" class="mirror-invite" data-inplane-world="mirror-pupil" hidden>对瞳室里，有一道视线比别的都久。<br><span>把这一页再翻一次，去对瞳室看看她手边搁着什么。</span></p>
+  </section>
+
+  <section class="block wrap" aria-labelledby="liveTitle">
+    <p class="kicker">03 / 此刻</p>
+    <h2 id="liveTitle">您现在正在做什么。</h2>
+    <div class="copy"><p>您每做一件事，我们就写一行。写在这里。</p></div>
+    <ol class="feed" id="feed" aria-live="polite"><li><time>00:00:00</time><span>您打开了这一页。</span></li></ol>
+    <p class="footnote" id="screenLine" style="margin-top:18px"></p>
+  </section>
+
+  <section class="block wrap" aria-labelledby="lastTitle">
+    <p class="kicker">04 / 上一位</p>
+    <h2 id="lastTitle">您不是第一个。</h2>
+    <div class="lastcopy">
+      <p class="big">上一位读者在这里读了 27 分钟。<br>最后一行停在这一句：</p>
+      <blockquote style="margin:0 0 24px;padding:0 0 0 22px;border-left:2px solid var(--hot);color:var(--fg);font-size:clamp(19px,2.1vw,28px);line-height:1.8">「原来我一直是对页的那个人。」</blockquote>
+      <p>上一位读者离开前，也回头看了一眼。<br>后面没有人。以后也不会有人。</p>
+      <p>现在轮到您了。</p>
+    </div>
+  </section>
+
+  <section class="block exit wrap">
+    <h2>您还想回去？</h2>
+    <p>可以。回临岚市图书馆的门还开着。<br>只是您在这边留下的影，已经比您重了。</p>
+    <a class="backlink" id="mirrorBack" data-return href="../home.html" hidden>回去，装作没看见 →</a>
+  </section>
+</main>
+<footer class="foot">
+  <span>未编目区 · 对页馆</span>
+  <span>本馆无法管理此页。您离开以后，请核对本馆那边少掉的痕迹。</span>
+</footer>
+<script src="../assets/js/content.js"></script>
+<script src="plane-door.js"></script>
+<script src="../assets/js/mirror-puzzle.js"></script>
+<script>
+(function () {
+  'use strict';
+  try { if (window.parent !== window) window.parent.postMessage({ type: 'linlan-view', view: 'mirror' }, '*'); } catch (pe) {}
+  try { if (window.parent !== window) window.parent.postMessage({ type: 'linlan-title', title: document.title }, '*'); } catch (pe2) {}
+  var $ = function (id) { return document.getElementById(id); };
+  function safeGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function safeSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function parseArr(s) { try { var v = JSON.parse(s || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+
+  var visits = parseInt(safeGet('linlan-mirror-visits') || '0', 10) + 1;
+  if (!isFinite(visits) || visits < 1) visits = 1;
+  safeSet('linlan-mirror-visits', String(visits));
+  if ($('visitNo')) $('visitNo').textContent = String(visits);
+
+  var started = Date.now();
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function fmt(ms) { var s = Math.max(0, Math.floor(ms / 1000)); return two(Math.floor(s / 3600)) + ':' + two(Math.floor(s / 60) % 60) + ':' + two(s % 60); }
+  function tick() { if ($('elapsed')) $('elapsed').textContent = fmt(Date.now() - started); }
+  tick(); window.setInterval(tick, 500);
+
+  var C = window.LINLAN_CONTENT;
+  var seen = parseArr(safeGet('linlan-seen')).map(Number).filter(function (n) { return n >= 1 && n <= 5; });
+  var heard = parseArr(safeGet('linlan-heard'));
+  var heardNames = { scale: '音阶', closing: '闭馆音乐', bell: '值班铃' };
+  if ($('seenReport')) {
+    if (!seen.length) { $('seenReport').innerHTML = '<span class="empty">您还没有读过任何一版。但您已经在这里了。</span>'; }
+    else {
+      var html = '读过的版次：';
+      seen.forEach(function (n) {
+        var ch = (C && C.editions && C.editions[n - 1]) ? C.editions[n - 1].lead.first : '';
+        html += '第 ' + n + ' 版<span class="mark">' + (ch || '？') + '</span>　';
+      });
+      $('seenReport').innerHTML = html;
+    }
+  }
+  if ($('heardReport')) {
+    var heardList = heard.filter(function (x) { return heardNames[x]; }).map(function (x) { return heardNames[x]; });
+    if (!heardList.length) $('heardReport').innerHTML = '<span class="empty">还没有。您在那一边还没听完。</span>';
+    else $('heardReport').innerHTML = heardList.join('、') + '　　我们替您听过了。';
+  }
+  var lastEd = safeGet('linlan-edition');
+  if ($('lastEdition')) $('lastEdition').textContent = (lastEd && /^[1-5]$/.test(lastEd)) ? '第 ' + lastEd + ' 版。您以为翻篇了。' : '尚无。';
+  if ($('screenLine')) $('screenLine').textContent = '您的窗口量得 ' + window.innerWidth + ' × ' + window.innerHeight + ' 个像素。我们看到的不止这些。';
+
+  /* 视线跟随 */
+  var iris = $('iris'), eye = $('eye'), cap = $('eyeCaption');
+  function lookAt(x, y) {
+    if (!iris || !eye) return;
+    var r = eye.getBoundingClientRect();
+    var dx = Math.max(-1, Math.min(1, (x - (r.left + r.width / 2)) / (window.innerWidth / 2)));
+    var dy = Math.max(-1, Math.min(1, (y - (r.top + r.height / 2)) / (window.innerHeight / 2)));
+    iris.style.transform = 'translate(' + (dx * r.width * .19).toFixed(1) + 'px,' + (dy * r.height * .25).toFixed(1) + 'px)';
+  }
+  window.addEventListener('pointermove', function (e) { lookAt(e.clientX, e.clientY); }, { passive: true });
+  window.addEventListener('pointerdown', function (e) { lookAt(e.clientX, e.clientY); }, { passive: true });
+
+  /* 动态记录：只在本页显示，不写进 localStorage */
+  var feed = $('feed');
+  var lastScroll = window.scrollY, lastLog = 0, scrollLogTimer = 0;
+  function addFeed(text) {
+    if (!feed) return;
+    var li = document.createElement('li'), t = document.createElement('time');
+    t.textContent = fmt(Date.now() - started);
+    li.appendChild(t); var sp = document.createElement('span'); sp.textContent = text; li.appendChild(sp);
+    feed.insertBefore(li, feed.firstChild);
+    while (feed.children.length > 8) feed.removeChild(feed.lastChild);
+  }
+  var startedAt = fmt(Date.now() - started);
+  window.setTimeout(function () { addFeed('您把视线移到了屏幕正中。'); }, 1300);
+  window.setTimeout(function () { addFeed('您停下来了。屏幕也停了下来。'); }, 3400);
+  window.setTimeout(function () { addFeed('您在读这一行。'); }, 6200);
+
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY;
+    var now = Date.now();
+    if (Math.abs(y - lastScroll) < 180 || now - lastLog < 1400) return;
+    lastLog = now; lastScroll = y;
+    addFeed('您滚动了 ' + Math.round(y) + ' 像素。我们跟着您。');
+  }, { passive: true });
+
+  var lastPoint = null, movedAt = 0;
+  window.addEventListener('pointermove', function (e) {
+    if (Date.now() - movedAt < 2200) return;
+    if (lastPoint && Math.hypot(e.clientX - lastPoint[0], e.clientY - lastPoint[1]) < 160) return;
+    movedAt = Date.now(); lastPoint = [e.clientX, e.clientY];
+    addFeed('您的手在屏幕（' + Math.round(e.clientX) + '，' + Math.round(e.clientY) + '）。');
+  }, { passive: true });
+
+  document.addEventListener('visibilitychange', function () { if (document.hidden) addFeed('您切到了别的标签页。我们还在。'); else addFeed('您回来了。'); });
+  window.addEventListener('resize', function () { if ($('screenLine')) $('screenLine').textContent = '您的窗口量得 ' + window.innerWidth + ' × ' + window.innerHeight + ' 个像素。我们看到的不止这些。'; });
+
+  var blinkN = 0, backN = 0;
+  var gate = $('mirrorGate'), gateForm = $('mirrorGateForm'), gateAnswer = $('mirrorGateAnswer'), gateOut = $('mirrorGateOut'), mirrorDoor = $('mirrorDoor'), mirrorBack = $('mirrorBack');
+  var solved = safeGet('linlan-mirror-solved') === '1';
+  var awake = solved || safeGet('linlan-mirror-awake') === '1';
+  function show(el, on) { if (el) el.hidden = !on; }
+  function syncGate() {
+    document.body.classList.toggle('awake', awake);
+    document.body.classList.toggle('solved', solved);
+    var invites = document.querySelectorAll('.mirror-invite');
+    for (var j = 0; j < invites.length; j++) invites[j].hidden = !(awake && !solved);
+    show(gate, awake);
+    if (solved) {
+      show(gateForm, false);
+      if (gateOut) { gateOut.textContent = '第三号。回望您的，是校对。'; gateOut.classList.add('is-right'); }
+      show(mirrorDoor, true);
+      show(mirrorBack, true);
+    } else {
+      show(gateForm, true);
+      if (gateOut) { gateOut.classList.remove('is-right'); if (gateOut.textContent === '第三号。回望您的，是校对。') gateOut.textContent = ''; }
+      show(mirrorDoor, false);
+      show(mirrorBack, false);
+    }
+  }
+  syncGate();
+  if (gateForm && gateAnswer && gateOut) gateForm.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (solved) return;
+    var M = window.LINLAN_MIRROR;
+    var ok = M ? M.isCorrect(gateAnswer.value) : false;
+    if (!ok) {
+      gateOut.classList.remove('is-right');
+      gateOut.textContent = '她还在看您。';
+      return;
+    }
+    solved = true; awake = true; safeSet('linlan-mirror-solved', '1');
+    gateAnswer.value = '';
+    syncGate();
+  });
+
+  if ($('blink')) $('blink').addEventListener('click', function () {
+    blinkN += 1;
+    if (eye) { eye.classList.remove('blink'); void eye.offsetWidth; eye.classList.add('blink'); }
+    if ($('actOut')) $('actOut').textContent = '您闭了 0.4 秒的眼。我们替您数完了。这已经是第 ' + blinkN + ' 次。';
+    addFeed('您眨了一下眼。我们看见了。');
+    window.setTimeout(function () { if (eye) eye.classList.remove('blink'); }, 450);
+  });
+  if ($('lookBack')) $('lookBack').addEventListener('click', function () {
+    backN += 1;
+    if ($('actOut')) $('actOut').textContent = '您回头了。后面没有东西。我们还在屏幕上。';
+    addFeed('您回头看了看身后。第 ' + backN + ' 次。');
+    if (!awake) { awake = true; safeSet('linlan-mirror-awake', '1'); syncGate(); }
+    window.setTimeout(function () { if ($('actOut')) $('actOut').textContent = '后面真的没有东西。您再回头一次也一样。我们还在屏幕上。'; }, 2800);
+  });
+  var links = document.querySelectorAll('[data-return]');
+  for (var i = 0; i < links.length; i++) links[i].addEventListener('click', function () {
+    document.body.setAttribute('data-leaving', '1');
+    try { sessionStorage.setItem('linlan-returned', '1'); sessionStorage.removeItem('linlan-rift'); } catch (e) {}
+  });
+})();
+</script>
+</body>
+</html>

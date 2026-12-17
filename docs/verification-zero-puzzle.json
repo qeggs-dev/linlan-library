@@ -1,0 +1,197 @@
+{
+  "checks": [
+    {
+      "name": "fresh zero entry via home 00:00 in iframe; URL constant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero 初始：gate / 3 invitations / zeroDoor / return link all locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero 初始：答案 38 不在可见正文",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "七次登记：awake；旧 mirror door 锁着；只出现 seat / binding 两处新邀请",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "七次登记后 return link 仍锁着（逃出必须先解题）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "seatInvite in center band → linlan-rift zero-seat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at seat invitation → 空椅间 in iframe, URL unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "空椅间: 图加载、alt 有椅与无人、线索 D 在正文",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "空椅间: 不在正文泄露 38 / 三十八",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "沿原页边回去 → zero (iframe, same URL)；awake 保留、零门仍锁",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bindInvite in center band → linlan-rift zero-bind",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at binding invitation → 装订室; URL unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "装订室: 生图 alt 点名四本旧册；正文写四册/九页/封皮不算读者/余下每页一位",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "装订室: 明确满册才上架，未装订在留灯处",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "装订室邀请（未装订的，在留灯处）入带 → 上膛 zero-light",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh at 留灯处 invitation → 留灯处; URL unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "留灯处: 生图 alt 点名五盏灯；图注五盏；正文：已装订不点灯 / 未装订一人一盏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "留灯处: 不泄露 38",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "从装订室链回到 zero 后仍是 awake，邀请仍可再进",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "交名 200ms：已归零文案仍在；gate 未出现",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "2.8 秒后：名字有效 0 个字；nameInvite 显示；零点放行口出现且题面简单",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "答题前：zeroDoor 与 return link 都锁着",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "错答 37 → 只显示「查无此位。」，门不动",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "答对数字 38 → 第三十八位。前三十七位，都算。；form 收起；door/return 解锁；internal invites 收起",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "解后结局自洽：zeroDoor 改为本篇收束，不再是对页馆邀请/无 data-next-world",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "解后滚动结局：不再上膛 mirror（独立小故事，不跨位面）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "solved 状态在同一停留内刷新持久：仍显示答对文案、zeroDoor、return link；form 与 invites 隐藏",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "解后点回馆链接正常回主页；URL 始终不变",
+      "ok": true,
+      "detail": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/home.html"
+      ]
+    },
+    {
+      "name": "整条 0 位读者题流程无 pageerror/console error/≥400",
+      "ok": true,
+      "detail": {
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "zero-seat mobile 390: no overflow, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "zero-bind mobile 390: no overflow, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "zero-light mobile 390: no overflow, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    },
+    {
+      "name": "zero-zero mobile 390: no overflow, no errors, has back",
+      "ok": true,
+      "detail": {
+        "over": 0,
+        "errs": [],
+        "bad": []
+      }
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total": 33,
+    "pass": 33,
+    "fail": 0
+  }
+}

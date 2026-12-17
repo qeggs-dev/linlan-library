@@ -1,0 +1,55 @@
+{
+  "1920": {
+    "overflow": [],
+    "pageErrors": [],
+    "docH": 17280
+  },
+  "1280": {
+    "overflow": [],
+    "pageErrors": [],
+    "docH": 16616
+  },
+  "1024": {
+    "overflow": [],
+    "pageErrors": [],
+    "docH": 15637
+  },
+  "768": {
+    "overflow": [],
+    "pageErrors": [],
+    "docH": 16370
+  },
+  "390": {
+    "overflow": [],
+    "pageErrors": [],
+    "docH": 17235
+  },
+  "360": {
+    "overflow": [],
+    "pageErrors": [],
+    "docH": 17516
+  },
+  "320": {
+    "overflow": [],
+    "pageErrors": [],
+    "docH": 18053
+  },
+  "file": {
+    "info": {
+      "title": "临岚市图书馆 · 第 1 版（0 人在读）",
+      "ed": "1",
+      "ready": true,
+      "lead": "听",
+      "stats": 4,
+      "w": 1440,
+      "sw": 1440,
+      "css": 1,
+      "imgs": [
+        true,
+        false
+      ]
+    },
+    "errors": [],
+    "afterReloadEd": "2"
+  }
+}
